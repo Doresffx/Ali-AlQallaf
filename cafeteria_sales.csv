@@ -1,0 +1,1042 @@
+date,day_of_week,weather,temperature_c,item,category,unit_price,units_sold,revenue
+2026-01-12,Monday,Sunny,13.7,Pizza Slice,Hot Food,3.5,60,210.0
+2026-01-12,Monday,Sunny,13.7,Chicken Wrap,Hot Food,4.0,35,140.0
+2026-01-12,Monday,Sunny,13.7,Tomato Soup,Hot Food,2.5,18,45.0
+2026-01-12,Monday,Sunny,13.7,Garden Salad,Cold Food,3.0,21,63.0
+2026-01-12,Monday,Sunny,13.7,Iced Lemon Tea,Drinks,1.75,31,54.25
+2026-01-12,Monday,Sunny,13.7,Hot Chocolate,Drinks,1.5,23,34.5
+2026-01-12,Monday,Sunny,13.7,Water Bottle,Drinks,1.0,46,46.0
+2026-01-12,Monday,Sunny,13.7,Ice Cream Cup,Snacks,2.0,11,22.0
+2026-01-12,Monday,Sunny,13.7,COOKIE,Snacks,1.25,40,50.0
+2026-01-13,Tuesday,Sunny,10.0,Pizza Slice,Hot Food,3.5,49,171.5
+2026-01-13,Tuesday,Sunny,10.0,Chicken Wrap,Hot Food,4.0,45,180.0
+2026-01-13,Tuesday,Sunny,10.0,Tomato Soup,Hot Food,2.5,25,62.5
+2026-01-13,Tuesday,Sunny,,Garden Salad,Cold Food,3.0,21,63.0
+2026-01-13,Tuesday,Sunny,10.0,Iced Lemon Tea,Drinks,1.75,15,26.25
+2026-01-13,Tuesday,Sunny,10.0,Hot Chocolate,Drinks,1.5,29,43.5
+2026-01-13,Tuesday,Sunny,10.0,Water Bottle,Drinks,1.0,32,32.0
+2026-01-13,Tuesday,Sunny,10.0,Ice Cream Cup,Snacks,2.0,3,6.0
+2026-01-13,Tuesday,Sunny,10.0,Cookie,Snacks,1.25,36,45.0
+2026-01-14,Wednesday,Sunny,12.3,Pizza Slice,Hot Food,3.5,48,168.0
+2026-01-14,Wednesday,Sunny,12.3,Chicken Wrap,Hot Food,4.0,40,160.0
+2026-01-14,Wednesday,Sunny,12.3,Tomato Soup,Hot Food,2.5,21,52.5
+2026-01-14,Wednesday,Sunny,12.3,Garden Salad,Cold Food,3.0,20,60.0
+2026-01-14,Wednesday,Sunny,12.3,Iced Lemon Tea,Drinks,1.75,27,47.25
+2026-01-14,Wednesday,Sunny,12.3,Hot Chocolate,Drinks,1.5,22,33.0
+2026-01-14,Wednesday,Sunny,12.3,Water Bottle,Drinks,1.0,50,50.0
+2026-01-14,Wednesday,Sunny,12.3,Ice Cream Cup,Snacks,2.0,13,26.0
+2026-01-14,Wednesday,Sunny,12.3,Cookie,Snacks,1.25,33,41.25
+2026-01-15,Thursday,rainy,7.9,Pizza Slice,Hot Food,3.5,64,224.0
+2026-01-15,Thursday,Rainy,7.9,Chicken Wrap,Hot Food,4.0,51,204.0
+2026-01-15,Thursday,Rainy,7.9,Tomato Soup,Hot Food,2.5,44,110.0
+2026-01-15,Thursday,Rainy,7.9,Garden Salad,Cold Food,3.0,13,39.0
+2026-01-15,Thursday,Rainy,7.9,Iced Lemon Tea,Drinks,1.75,4,7.0
+2026-01-15,Thursday,Rainy,7.9,Hot Chocolate,Drinks,1.5,46,69.0
+2026-01-15,Thursday,Rainy,7.9,Water Bottle,Drinks,1.0,32,32.0
+2026-01-15,Thursday,Rainy,7.9,Ice Cream Cup,Snacks,2.0,2,4.0
+2026-01-15,Thursday,Rainy,7.9,cookie,Snacks,1.25,31,38.75
+2026-01-16,Friday,Rainy,17.1,Pizza Slice,Hot Food,3.5,113,395.5
+2026-01-16,Friday,Rainy,17.1,Chicken Wrap,Hot Food,4.0,47,188.0
+2026-01-16,Friday,Rainy,17.1,Tomato Soup,Hot Food,2.5,32,80.0
+2026-01-16,Friday,Rainy,17.1,Garden Salad,Cold Food,3.0,18,54.0
+2026-01-16,Friday,Rainy,17.1,Iced Lemon Tea,Drinks,1.75,22,38.5
+2026-01-16,Friday,Rainy,17.1,Hot Chocolate,Drinks,1.5,29,43.5
+2026-01-16,Friday,Rainy,17.1,Water Bottle,Drinks,1.0,47,47.0
+2026-01-16,Friday,Rainy,17.1,Ice Cream Cup,Snacks,2.0,16,32.0
+2026-01-16,Friday,Rainy,17.1,Cookie,Snacks,1.25,50,62.5
+2026-01-19,Monday,Sunny,15.5,Pizza Slice,Hot Food,3.5,66,231.0
+2026-01-19,Monday,Sunny,15.5,Chicken Wrap,Hot Food,4.0,38,152.0
+2026-01-19,Monday,Sunny,15.5,Tomato Soup,Hot Food,2.5,19,47.5
+2026-01-19,Monday,Sunny,15.5,Garden Salad,Cold Food,3.0,21,63.0
+2026-01-19,Monday,Sunny,15.5,Iced Lemon Tea,Drinks,1.75,32,56.0
+2026-01-19,Monday,Sunny,15.5,Hot Chocolate,Drinks,1.5,22,33.0
+2026-01-19,Monday,Sunny,15.5,Water Bottle,Drinks,1.0,41,41.0
+2026-01-19,Monday,Sunny,15.5,Ice Cream Cup,Snacks,2.0,17,34.0
+2026-01-19,Monday,Sunny,15.5,Cookie,Snacks,1.25,39,48.75
+2026-01-20,Tuesday,Rainy,12.8,Pizza Slice,Hot Food,3.5,66,231.0
+2026-01-20,Tuesday,Rainy,12.8,Chicken Wrap,Hot Food,4.0,45,180.0
+2026-01-20,Tuesday,Rainy,12.8,Tomato Soup,Hot Food,2.5,36,90.0
+2026-01-20,Tuesday,Rainy,12.8,Garden Salad,Cold Food,3.0,15,45.0
+2026-01-20,Tuesday,Rainy,12.8,Iced Lemon Tea,Drinks,1.75,19,33.25
+2026-01-20,Tuesday,rainy,12.8,HOT CHOCOLATE,Drinks,1.5,38,57.0
+2026-01-20,Tuesday,Rainy,12.8,Water Bottle,Drinks,1.0,30,30.0
+2026-01-20,Tuesday,Rainy,12.8,Ice Cream Cup,Snacks,2.0,4,8.0
+2026-01-20,Tuesday,Rainy,12.8,Cookie,Snacks,1.25,39,48.75
+2026-01-21,Wednesday,Sunny,13.1,Pizza Slice,Hot Food,3.5,62,217.0
+2026-01-21,Wednesday,Sunny,13.1,Chicken Wrap,Hot Food,4.0,36,144.0
+2026-01-21,Wednesday,Sunny,13.1,TOMATO SOUP,Hot Food,2.5,16,40.0
+2026-01-21,Wednesday,Sunny,13.1,Garden Salad,Cold Food,3.0,20,60.0
+2026-01-21,Wednesday,Sunny,13.1,Iced Lemon Tea,Drinks,1.75,22,38.5
+2026-01-21,Wednesday,Sunny,13.1,Hot Chocolate,Drinks,1.5,21,31.5
+2026-01-21,Wednesday,Sunny,13.1,Water Bottle,Drinks,1.0,39,39.0
+2026-01-21,Wednesday,Sunny,,Ice Cream Cup,Snacks,2.0,9,18.0
+2026-01-21,Wednesday,Sunny,13.1,Cookie,Snacks,1.25,40,50.0
+2026-01-22,Thursday,Rainy,10.3,Pizza Slice,Hot Food,3.5,63,220.5
+2026-01-22,Thursday,Rainy,10.3,CHICKEN WRAP,Hot Food,4.0,41,164.0
+2026-01-22,Thursday,Rainy,10.3,Tomato Soup,Hot Food,2.5,37,92.5
+2026-01-22,Thursday,Rainy,10.3,Garden Salad,Cold Food,3.0,11,33.0
+2026-01-22,Thursday,Rainy,10.3,Iced Lemon Tea,Drinks,1.75,13,22.75
+2026-01-22,Thursday,Rainy,10.3,Hot Chocolate,Drinks,1.5,41,61.5
+2026-01-22,Thursday,rainy,10.3,Water Bottle,Drinks,1.0,38,38.0
+2026-01-22,Thursday,Rainy,10.3,Ice Cream Cup,Snacks,2.0,3,6.0
+2026-01-22,Thursday,Rainy,10.3,Cookie,Snacks,1.25,39,48.75
+2026-01-23,Friday,Sunny,13.4,Pizza Slice,Hot Food,3.5,111,388.5
+2026-01-23,Friday,Sunny,13.4,Chicken Wrap,Hot Food,4.0,35,140.0
+2026-01-23,Friday,Sunny,13.4,Tomato Soup,Hot Food,2.5,19,47.5
+2026-01-23,Friday,Sunny,13.4,Garden Salad,Cold Food,3.0,23,69.0
+2026-01-23,Friday,Sunny,13.4,Iced Lemon Tea,Drinks,1.75,24,42.0
+2026-01-23,Friday,Sunny,13.4,hot chocolate,Drinks,1.5,22,33.0
+2026-01-23,Friday,Sunny,13.4,Water Bottle,Drinks,1.0,38,38.0
+2026-01-23,Friday,Sunny,13.4,Ice Cream Cup,Snacks,2.0,11,22.0
+2026-01-23,Friday,Sunny,13.4,Cookie,Snacks,1.25,34,42.5
+2026-01-26,Monday,Sunny,18.1,Pizza Slice,Hot Food,3.5,60,210.0
+2026-01-26,Monday,Sunny,18.1,Chicken Wrap,Hot Food,4.0,40,160.0
+2026-01-26,Monday,Sunny,18.1,Tomato Soup,Hot Food,2.5,13,32.5
+2026-01-26,Monday,Sunny,18.1,Garden Salad,Cold Food,3.0,28,84.0
+2026-01-26,Monday,Sunny,18.1,Iced Lemon Tea,Drinks,1.75,39,68.25
+2026-01-26,Monday,Sunny,18.1,Hot Chocolate,Drinks,1.5,16,24.0
+2026-01-26,Monday,Sunny,18.1,Water Bottle,Drinks,1.0,58,58.0
+2026-01-26,Monday,Sunny,18.1,Ice Cream Cup,Snacks,2.0,21,42.0
+2026-01-26,Monday,Sunny,18.1,Cookie,Snacks,1.25,35,43.75
+2026-01-27,Tuesday,Sunny,17.4,Pizza Slice,Hot Food,3.5,54,189.0
+2026-01-27,Tuesday,Sunny,17.4,Chicken Wrap,Hot Food,4.0,37,148.0
+2026-01-27,Tuesday,Sunny,17.4,Tomato Soup,Hot Food,2.5,14,35.0
+2026-01-27,Tuesday,Sunny,17.4,Garden Salad,Cold Food,3.0,23,69.0
+2026-01-27,Tuesday,Sunny,17.4,Iced Lemon Tea,Drinks,1.75,36,63.0
+2026-01-27,Tuesday,Sunny,17.4,Hot Chocolate,Drinks,1.5,15,22.5
+2026-01-27,Tuesday,Sunny,17.4,Water Bottle,Drinks,1.0,56,56.0
+2026-01-27,Tuesday,Sunny,17.4,Ice Cream Cup,Snacks,2.0,20,40.0
+2026-01-27,Tuesday,Sunny,17.4,Cookie,Snacks,1.25,32,40.0
+2026-01-28,Wednesday,Sunny,16.9,Pizza Slice,Hot Food,3.5,64,224.0
+2026-01-28,Wednesday,Sunny,16.9,Chicken Wrap,Hot Food,4.0,36,144.0
+2026-01-28,Wednesday,Sunny,16.9,Tomato Soup,Hot Food,2.5,20,50.0
+2026-01-28,Wednesday,Sunny,16.9,GARDEN SALAD,Cold Food,3.0,25,75.0
+2026-01-28,Wednesday,Sunny,16.9,Iced Lemon Tea,Drinks,1.75,37,64.75
+2026-01-28,Wednesday,Sunny,16.9,Hot Chocolate,Drinks,1.5,15,22.5
+2026-01-28,Wednesday,Sunny,16.9,Water Bottle,Drinks,1.0,38,38.0
+2026-01-28,Wednesday,Sunny,16.9,ice cream cup,Snacks,2.0,18,36.0
+2026-01-28,Wednesday,Sunny,16.9,Cookie,Snacks,1.25,38,47.5
+2026-01-29,Thursday,Sunny,11.6,Pizza Slice,Hot Food,3.5,50,175.0
+2026-01-29,Thursday,Sunny,11.6,Chicken Wrap,Hot Food,4.0,44,176.0
+2026-01-29,Thursday,sunny,11.6,Tomato Soup,Hot Food,2.5,22,55.0
+2026-01-29,Thursday,Sunny,11.6,Garden Salad,Cold Food,3.0,19,57.0
+2026-01-29,Thursday,sunny,11.6,Iced Lemon Tea,Drinks,1.75,26,45.5
+2026-01-29,Thursday,Sunny,11.6,Hot Chocolate,Drinks,1.5,26,39.0
+2026-01-29,Thursday,Sunny,11.6,Water Bottle,Drinks,1.0,43,43.0
+2026-01-29,Thursday,Sunny,11.6,Ice Cream Cup,Snacks,2.0,7,14.0
+2026-01-29,Thursday,Sunny,11.6,Cookie,Snacks,1.25,34,42.5
+2026-01-30,Friday,Sunny,18.3,Pizza Slice,Hot Food,3.5,94,329.0
+2026-01-30,Friday,SUNNY,18.3,CHICKEN WRAP,Hot Food,4.0,46,184.0
+2026-01-30,Friday,Sunny,18.3,Tomato Soup,Hot Food,2.5,12,30.0
+2026-01-30,Friday,Sunny,18.3,Garden Salad,Cold Food,3.0,23,69.0
+2026-01-30,Friday,Sunny ,18.3,Iced Lemon Tea,Drinks,1.75,42,73.5
+2026-01-30,Friday,Sunny,18.3,Hot Chocolate,Drinks,1.5,14,21.0
+2026-01-30,Friday,Sunny,18.3,Water Bottle,Drinks,1.0,45,45.0
+2026-01-30,Friday,Sunny,18.3,Ice Cream Cup,Snacks,2.0,23,46.0
+2026-01-30,Friday,Sunny,18.3,Cookie,Snacks,1.25,38,47.5
+2026-02-02,Monday,Sunny,14.2,Pizza Slice,Hot Food,3.5,71,248.5
+2026-02-02,Monday,Sunny,14.2,Chicken Wrap,Hot Food,4.0,38,152.0
+2026-02-02,Monday,Sunny,14.2,Tomato Soup,Hot Food,2.5,18,45.0
+2026-02-02,Monday,Sunny,14.2,Garden Salad,Cold Food,3.0,21,63.0
+2026-02-02,Monday,Sunny,14.2,Iced Lemon Tea,Drinks,1.75,35,61.25
+2026-02-02,Monday,Sunny,14.2,Hot Chocolate,Drinks,1.5,19,28.5
+2026-02-02,Monday,Sunny,14.2,Water Bottle,Drinks,1.0,39,39.0
+2026-02-02,Monday,Sunny,,Ice Cream Cup,Snacks,2.0,13,26.0
+2026-02-02,Monday,Sunny,14.2,Cookie,Snacks,1.25,34,42.5
+2026-02-03,Tuesday,Sunny,11.6,Pizza Slice,Hot Food,3.5,53,185.5
+2026-02-03,Tuesday,Sunny,11.6,CHICKEN WRAP,Hot Food,4.0,45,180.0
+2026-02-03,Tuesday,Sunny,11.6,Tomato Soup,Hot Food,2.5,24,60.0
+2026-02-03,Tuesday,Sunny,11.6,Garden Salad,Cold Food,3.0,15,45.0
+2026-02-03,Tuesday,Sunny ,,Iced Lemon Tea,Drinks,1.75,22,38.5
+2026-02-03,Tuesday,Sunny,11.6,Hot Chocolate,Drinks,1.5,22,33.0
+2026-02-03,Tuesday,Sunny,11.6,Water Bottle,Drinks,1.0,33,33.0
+2026-02-03,Tuesday,Sunny,11.6,Ice Cream Cup,Snacks,2.0,6,12.0
+2026-02-03,Tuesday,Sunny,11.6,Cookie,Snacks,1.25,37,46.25
+2026-02-04,Wednesday,Sunny,18.6,Pizza Slice,Hot Food,3.5,55,192.5
+2026-02-04,Wednesday,Sunny,18.6,Chicken Wrap,Hot Food,4.0,36,144.0
+2026-02-04,Wednesday,Sunny,18.6,Tomato Soup,Hot Food,2.5,12,30.0
+2026-02-04,Wednesday,Sunny,18.6,Garden Salad,Cold Food,3.0,28,84.0
+2026-02-04,Wednesday,Sunny,18.6,Iced Lemon Tea,Drinks,1.75,42,73.5
+2026-02-04,Wednesday,Sunny,18.6,Hot Chocolate,Drinks,1.5,15,22.5
+2026-02-04,Wednesday,Sunny,18.6,Water Bottle,Drinks,1.0,53,53.0
+2026-02-04,Wednesday,Sunny,18.6,Ice Cream Cup,Snacks,2.0,25,50.0
+2026-02-04,Wednesday,Sunny,18.6,Cookie,Snacks,1.25,35,43.75
+2026-02-04,Wednesday,Sunny,18.6,Garden Salad,Cold Food,3.0,28,84.0
+2026-02-05,Thursday,Sunny,18.9,Pizza Slice,Hot Food,3.5,54,189.0
+2026-02-05,Thursday,Sunny,18.9,Chicken Wrap,Hot Food,4.0,38,152.0
+2026-02-05,Thursday,Sunny,18.9,Tomato Soup,Hot Food,2.5,15,37.5
+2026-02-05,Thursday,SUNNY,18.9,Garden Salad,Cold Food,3.0,27,81.0
+2026-02-05,Thursday,Sunny,18.9,Iced Lemon Tea,Drinks,1.75,42,73.5
+2026-02-05,Thursday,Sunny,18.9,HOT CHOCOLATE,Drinks,1.5,12,18.0
+2026-02-05,Thursday,Sunny,18.9,Water Bottle,Drinks,1.0,48,48.0
+2026-02-05,Thursday,Sunny,18.9,Ice Cream Cup,Snacks,2.0,25,50.0
+2026-02-05,Thursday,Sunny,18.9,Cookie,Snacks,1.25,38,47.5
+2026-02-06,Friday,Sunny,22.7,Pizza Slice,Hot Food,3.5,96,336.0
+2026-02-06,Friday,Sunny,22.7,Chicken Wrap,Hot Food,4.0,44,176.0
+2026-02-06,Friday,Sunny,22.7,Tomato Soup,Hot Food,2.5,8,20.0
+2026-02-06,Friday,Sunny,22.7,Garden Salad,Cold Food,3.0,22,66.0
+2026-02-06,Friday,sunny,22.7,Iced Lemon Tea,Drinks,1.75,53,92.75
+2026-02-06,Friday,Sunny,22.7,Hot Chocolate,Drinks,1.5,10,15.0
+2026-02-06,Friday,Sunny,22.7,Water Bottle,Drinks,1.0,64,64.0
+2026-02-06,Friday,Sunny,22.7,Ice Cream Cup,Snacks,2.0,37,74.0
+2026-02-06,Friday,Sunny,22.7,Cookie,Snacks,1.25,39,48.75
+2026-02-09,Monday,Rainy,17.6,Pizza Slice,Hot Food,3.5,66,231.0
+2026-02-09,Monday,Rainy,17.6,Chicken Wrap,Hot Food,4.0,45,180.0
+2026-02-09,Monday,Rainy,17.6,Tomato Soup,Hot Food,2.5,31,77.5
+2026-02-09,Monday,Rainy,17.6,Garden Salad,Cold Food,3.0,21,63.0
+2026-02-09,Monday,Rainy,17.6,ICED LEMON TEA,Drinks,1.75,24,42.0
+2026-02-09,Monday,Rainy,17.6,Hot Chocolate,Drinks,1.5,36,54.0
+2026-02-09,Monday,Rainy,17.6,Water Bottle,Drinks,1.0,43,43.0
+2026-02-09,Monday,Rainy,17.6,Ice Cream Cup,Snacks,2.0,16,32.0
+2026-02-09,Monday,Rainy,17.6,cookie,Snacks,1.25,39,48.75
+2026-02-10,Tuesday,Sunny,15.3,Pizza Slice,Hot Food,3.5,54,189.0
+2026-02-10,Tuesday,Sunny,15.3,Chicken Wrap ,Hot Food,4.0,34,136.0
+2026-02-10,Tuesday,Sunny,15.3,Tomato Soup,Hot Food,2.5,17,42.5
+2026-02-10,Tuesday,Sunny,15.3,Garden Salad,Cold Food,3.0,22,66.0
+2026-02-10,Tuesday,Sunny,15.3,Iced Lemon Tea,Drinks,1.75,31,54.25
+2026-02-10,Tuesday,Sunny,15.3,Hot Chocolate,Drinks,1.5,17,25.5
+2026-02-10,Tuesday,Sunny,15.3,Water Bottle,Drinks,1.0,46,46.0
+2026-02-10,Tuesday,Sunny,15.3,Ice Cream Cup,Snacks,2.0,19,38.0
+2026-02-10,Tuesday,Sunny,15.3,Cookie,Snacks,1.25,42,52.5
+2026-02-11,Wednesday,rainy,14.5,Pizza Slice,Hot Food,3.5,67,234.5
+2026-02-11,Wednesday,Rainy,14.5,Chicken Wrap,Hot Food,4.0,37,148.0
+2026-02-11,Wednesday,Rainy,14.5,Tomato Soup,Hot Food,2.5,35,87.5
+2026-02-11,Wednesday,Rainy,14.5,Garden Salad,Cold Food,3.0,17,51.0
+2026-02-11,Wednesday,Rainy,14.5,Iced Lemon Tea,Drinks,1.75,20,35.0
+2026-02-11,Wednesday,Rainy,14.5,Hot Chocolate,Drinks,1.5,28,42.0
+2026-02-11,Wednesday,Rainy,14.5,Water Bottle,Drinks,1.0,37,37.0
+2026-02-11,Wednesday,Rainy,14.5,Ice Cream Cup,Snacks,2.0,9,18.0
+2026-02-11,Wednesday,Rainy,14.5,Cookie,Snacks,1.25,38,47.5
+2026-02-12,Thursday,Sunny,14.2,Pizza Slice,Hot Food,3.5,58,203.0
+2026-02-12,Thursday,Sunny,14.2,Chicken Wrap,Hot Food,4.0,47,188.0
+2026-02-12,Thursday,Sunny,14.2,Tomato Soup,Hot Food,2.5,19,47.5
+2026-02-12,Thursday,Sunny,14.2,Garden Salad,Cold Food,3.0,22,66.0
+2026-02-12,Thursday,Sunny,14.2,Iced Lemon Tea,Drinks,1.75,22,38.5
+2026-02-12,Thursday,SUNNY,14.2,Hot Chocolate,Drinks,1.5,23,34.5
+2026-02-12,Thursday,Sunny,14.2,Water Bottle,Drinks,1.0,50,50.0
+2026-02-12,Thursday,Sunny,14.2,Ice Cream Cup,Snacks,2.0,15,30.0
+2026-02-12,Thursday,Sunny,14.2,Cookie,Snacks,1.25,30,37.5
+2026-02-13,Friday,Sunny,14.4,Pizza Slice,Hot Food,3.5,95,332.5
+2026-02-13,Friday,Sunny,,Chicken Wrap,Hot Food,4.0,43,172.0
+2026-02-13,Friday,Sunny,14.4,Tomato Soup,Hot Food,2.5,18,45.0
+2026-02-13,Friday,Sunny,14.4,Garden Salad ,Cold Food,3.0,17,51.0
+2026-02-13,Friday,Sunny,,Iced Lemon Tea,Drinks,1.75,26,45.5
+2026-02-13,Friday,Sunny,14.4,Hot Chocolate,Drinks,1.5,20,30.0
+2026-02-13,Friday,Sunny,14.4,Water Bottle,Drinks,1.0,48,48.0
+2026-02-13,Friday,Sunny,14.4,Ice Cream Cup,Snacks,2.0,16,32.0
+2026-02-13,Friday,Sunny,14.4,Cookie,Snacks,1.25,45,56.25
+2026-02-16,Monday,Sunny,13.9,Pizza Slice,Hot Food,3.5,58,203.0
+2026-02-16,Monday,Sunny,13.9,CHICKEN WRAP,Hot Food,4.0,36,144.0
+2026-02-16,Monday,Sunny,13.9,Tomato Soup,Hot Food,2.5,18,45.0
+2026-02-16,Monday,Sunny,13.9,GARDEN SALAD,Cold Food,3.0,16,48.0
+2026-02-16,Monday,Sunny,13.9,Iced Lemon Tea,Drinks,1.75,28,49.0
+2026-02-16,Monday,Sunny,13.9,Hot Chocolate,Drinks,1.5,24,36.0
+2026-02-16,Monday,Sunny,13.9,Water Bottle,Drinks,1.0,48,48.0
+2026-02-16,Monday,Sunny,13.9,Ice Cream Cup,Snacks,2.0,13,26.0
+2026-02-16,Monday,Sunny,13.9,Cookie,Snacks,1.25,36,45.0
+2026-02-17,Tuesday,Sunny,20.5,Pizza Slice,Hot Food,3.5,49,171.5
+2026-02-17,Tuesday,Sunny,20.5,Chicken Wrap,Hot Food,4.0,42,168.0
+2026-02-17,Tuesday,Sunny,20.5,Tomato Soup,Hot Food,2.5,14,35.0
+2026-02-17,Tuesday,Sunny,20.5,Garden Salad,Cold Food,3.0,30,90.0
+2026-02-17,Tuesday,Sunny,20.5,Iced Lemon Tea,Drinks,1.75,48,84.0
+2026-02-17,Tuesday,Sunny,20.5,Hot Chocolate,Drinks,1.5,14,21.0
+2026-02-17,Tuesday,Sunny,20.5,Water Bottle,Drinks,1.0,57,57.0
+2026-02-17,Tuesday,Sunny,20.5,Ice Cream Cup,Snacks,2.0,28,56.0
+2026-02-17,Tuesday,Sunny,20.5,Cookie,Snacks,1.25,42,52.5
+2026-02-18,Wednesday,Sunny,13.7,Pizza Slice,Hot Food,3.5,63,220.5
+2026-02-18,Wednesday,Sunny,13.7,Chicken Wrap,Hot Food,4.0,36,144.0
+2026-02-18,Wednesday,Sunny,13.7,Tomato Soup,Hot Food,2.5,23,57.5
+2026-02-18,Wednesday,Sunny,13.7,Garden Salad,Cold Food,3.0,25,75.0
+2026-02-18,Wednesday,Sunny,13.7,Iced Lemon Tea,Drinks,1.75,28,49.0
+2026-02-18,Wednesday,Sunny,13.7,Hot Chocolate,Drinks,1.5,22,33.0
+2026-02-18,Wednesday,Sunny,13.7,Water Bottle,Drinks,1.0,36,36.0
+2026-02-18,Wednesday,Sunny,13.7,Ice Cream Cup,Snacks,2.0,14,28.0
+2026-02-18,Wednesday,Sunny,13.7,Cookie,Snacks,1.25,32,40.0
+2026-02-19,Thursday,Sunny,14.2,Pizza Slice,Hot Food,3.5,58,203.0
+2026-02-19,Thursday,Sunny,14.2,Chicken Wrap,Hot Food,4.0,34,136.0
+2026-02-19,Thursday,Sunny,14.2,Tomato Soup,Hot Food,2.5,20,50.0
+2026-02-19,Thursday,Sunny,14.2,Garden Salad,Cold Food,3.0,21,63.0
+2026-02-19,Thursday,Sunny,14.2,Iced Lemon Tea,Drinks,1.75,32,56.0
+2026-02-19,Thursday,Sunny,14.2,Hot Chocolate,Drinks,1.5,22,33.0
+2026-02-19,Thursday,Sunny,14.2,water bottle,Drinks,1.0,41,41.0
+2026-02-19,Thursday,Sunny,14.2,Ice Cream Cup,Snacks,2.0,13,26.0
+2026-02-19,Thursday,Sunny,14.2,Cookie,Snacks,1.25,37,46.25
+2026-02-20,Friday,Sunny,14.7,Pizza Slice,Hot Food,3.5,94,329.0
+2026-02-20,Friday,Sunny,14.7,Chicken Wrap,Hot Food,4.0,53,212.0
+2026-02-20,Friday,Sunny,14.7,Tomato Soup,Hot Food,2.5,23,57.5
+2026-02-20,Friday,Sunny,,Garden Salad,Cold Food,3.0,24,72.0
+2026-02-20,Friday,Sunny,14.7,Iced Lemon Tea,Drinks,1.75,36,63.0
+2026-02-20,Friday,Sunny,14.7,Hot Chocolate,Drinks,1.5,22,33.0
+2026-02-20,Friday,Sunny,14.7,Water Bottle,Drinks,1.0,39,39.0
+2026-02-20,Friday,Sunny,14.7,Ice Cream Cup,Snacks,2.0,17,34.0
+2026-02-20,Friday,Sunny,14.7,Cookie,Snacks,1.25,39,48.75
+2026-02-23,Monday,Sunny,17.0,Pizza Slice,Hot Food,3.5,66,231.0
+2026-02-23,Monday,Sunny,17.0,Chicken Wrap,Hot Food,4.0,37,148.0
+2026-02-23,Monday,SUNNY,17.0,Tomato Soup,Hot Food,2.5,16,40.0
+2026-02-23,Monday,Sunny,17.0,Garden Salad,Cold Food,3.0,26,78.0
+2026-02-23,Monday,Sunny,17.0,Iced Lemon Tea,Drinks,1.75,37,64.75
+2026-02-23,Monday,Sunny,17.0,Hot Chocolate,Drinks,1.5,16,24.0
+2026-02-23,Monday,Sunny,17.0,Water Bottle,Drinks,1.0,52,52.0
+2026-02-23,Monday,Sunny,17.0,Ice Cream Cup,Snacks,2.0,19,38.0
+2026-02-23,Monday,Sunny,17.0,Cookie,Snacks,1.25,33,41.25
+2026-02-24,Tuesday,Sunny,20.7,Pizza Slice,Hot Food,3.5,65,227.5
+2026-02-24,Tuesday,Sunny,20.7,Chicken Wrap,Hot Food,4.0,36,144.0
+2026-02-24,Tuesday,Sunny,20.7,Tomato Soup,Hot Food,2.5,11,27.5
+2026-02-24,Tuesday,Sunny,20.7,Garden Salad,Cold Food,3.0,21,63.0
+2026-02-24,Tuesday,Sunny,20.7,Iced Lemon Tea,Drinks,1.75,47,82.25
+2026-02-24,Tuesday,Sunny,20.7,Hot Chocolate,Drinks,1.5,11,16.5
+2026-02-24,Tuesday,Sunny,20.7,Water Bottle,Drinks,1.0,61,61.0
+2026-02-24,Tuesday,Sunny,20.7,Ice Cream Cup,Snacks,2.0,26,52.0
+2026-02-24,Tuesday,Sunny,20.7,Cookie,Snacks,1.25,27,33.75
+2026-02-25,Wednesday,Rainy,28.8,Pizza Slice,Hot Food,3.5,62,217.0
+2026-02-25,Wednesday,Rainy,28.8,Chicken Wrap,Hot Food,4.0,48,192.0
+2026-02-25,Wednesday,Rainy ,28.8,Tomato Soup,Hot Food,2.5,19,47.5
+2026-02-25,Wednesday,Rainy,28.8,Garden Salad,Cold Food,3.0,24,72.0
+2026-02-25,Wednesday,Rainy,28.8,Iced Lemon Tea,Drinks,1.75,56,98.0
+2026-02-25,Wednesday,Rainy,28.8,Hot Chocolate,Drinks,1.5,9,13.5
+2026-02-25,Wednesday,Rainy,28.8,Water Bottle,Drinks,1.0,69,69.0
+2026-02-25,Wednesday,Rainy ,28.8,Ice Cream Cup,Snacks,2.0,33,66.0
+2026-02-25,Wednesday,Rainy,28.8,Cookie,Snacks,1.25,44,55.0
+2026-02-26,Thursday,Hot,24.9,Pizza Slice,Hot Food,3.5,48,168.0
+2026-02-26,Thursday,Hot,24.9,Chicken Wrap,Hot Food,4.0,42,168.0
+2026-02-26,Thursday,Hot,24.9,Tomato Soup,Hot Food,2.5,13,32.5
+2026-02-26,Thursday,Hot,24.9,Garden Salad,Cold Food,3.0,26,78.0
+2026-02-26,Thursday,Hot,24.9,Iced Lemon Tea,Drinks,1.75,61,106.75
+2026-02-26,Thursday,Hot,24.9,Hot Chocolate,Drinks,1.5,2,3.0
+2026-02-26,Thursday,Hot,24.9,Water Bottle,Drinks,1.0,70,70.0
+2026-02-26,Thursday,Hot,24.9,Ice Cream Cup,Snacks,2.0,33,66.0
+2026-02-26,Thursday,Hot,24.9,Cookie,Snacks,1.25,31,38.75
+2026-02-27,Friday,Rainy,21.0,Pizza Slice,Hot Food,3.5,100,350.0
+2026-02-27,Friday,Rainy,21.0,Chicken Wrap,Hot Food,4.0,44,176.0
+2026-02-27,Friday,Rainy,21.0,Tomato Soup,Hot Food,2.5,31,77.5
+2026-02-27,Friday,Rainy,21.0,Garden Salad ,Cold Food,3.0,25,75.0
+2026-02-27,Friday,Rainy,21.0,Iced Lemon Tea,Drinks,1.75,32,56.0
+2026-02-27,Friday,Rainy,21.0,Hot Chocolate,Drinks,1.5,26,39.0
+2026-02-27,Friday,Rainy,21.0,Water Bottle,Drinks,1.0,45,45.0
+2026-02-27,Friday,Rainy,21.0,Ice Cream Cup,Snacks,2.0,24,48.0
+2026-02-27,Friday,Rainy,21.0,Cookie,Snacks,1.25,45,56.25
+2026-03-02,Monday,Sunny,17.5,Pizza Slice,Hot Food,3.5,52,182.0
+2026-03-02,Monday,Sunny,17.5,Chicken Wrap,Hot Food,4.0,34,136.0
+2026-03-02,Monday,Sunny,17.5,Tomato Soup,Hot Food,2.5,16,40.0
+2026-03-02,Monday,Sunny,17.5,Garden Salad,Cold Food,3.0,23,69.0
+2026-03-02,Monday,Sunny,,Iced Lemon Tea,Drinks,1.75,38,66.5
+2026-03-02,Monday,Sunny,17.5,Hot Chocolate,Drinks,1.5,21,31.5
+2026-03-02,Monday,Sunny,,Water Bottle ,Drinks,1.0,55,55.0
+2026-03-02,Monday,Sunny,17.5,Ice Cream Cup,Snacks,2.0,25,50.0
+2026-03-02,Monday,Sunny,17.5,Cookie,Snacks,1.25,36,45.0
+2026-03-03,Tuesday,Rainy,23.5,Pizza Slice,Hot Food,3.5,62,217.0
+2026-03-03,Tuesday,Rainy,23.5,Chicken Wrap,Hot Food,4.0,38,152.0
+2026-03-03,Tuesday,Rainy,23.5,Tomato Soup,Hot Food,2.5,22,55.0
+2026-03-03,Tuesday,rainy,,Garden Salad,Cold Food,3.0,24,72.0
+2026-03-03,Tuesday,Rainy,23.5,Iced Lemon Tea,Drinks,1.75,42,73.5
+2026-03-03,Tuesday,rainy,23.5,Hot Chocolate,Drinks,1.5,20,30.0
+2026-03-03,Tuesday,Rainy,23.5,Water Bottle,Drinks,1.0,59,59.0
+2026-03-03,Tuesday,Rainy,23.5,Ice Cream Cup,Snacks,2.0,29,58.0
+2026-03-03,Tuesday,Rainy,23.5,Cookie,Snacks,1.25,46,57.5
+2026-03-04,Wednesday,Hot,25.2,Pizza Slice,Hot Food,3.5,58,203.0
+2026-03-04,Wednesday,Hot,25.2,Chicken Wrap,Hot Food,4.0,42,168.0
+2026-03-04,Wednesday,Hot,25.2,Tomato Soup,Hot Food,2.5,7,17.5
+2026-03-04,Wednesday,Hot,25.2,Garden Salad,Cold Food,3.0,35,105.0
+2026-03-04,Wednesday,Hot,25.2,Iced Lemon Tea,Drinks,1.75,61,106.75
+2026-03-04,Wednesday,Hot,25.2,Hot Chocolate,Drinks,1.5,2,3.0
+2026-03-04,Wednesday,Hot,25.2,Water Bottle,Drinks,1.0,70,70.0
+2026-03-04,Wednesday,Hot,25.2,Ice Cream Cup,Snacks,2.0,40,80.0
+2026-03-04,Wednesday,Hot,25.2,Cookie ,Snacks,1.25,34,42.5
+2026-03-05,Thursday,Sunny,12.9,Pizza Slice,Hot Food,3.5,66,231.0
+2026-03-05,Thursday,Sunny,12.9,Chicken Wrap,Hot Food,4.0,26,104.0
+2026-03-05,Thursday,Sunny,12.9,Tomato Soup,Hot Food,2.5,20,50.0
+2026-03-05,Thursday,Sunny,12.9,Garden Salad,Cold Food,3.0,13,39.0
+2026-03-05,Thursday,Sunny,12.9,Iced Lemon Tea,Drinks,1.75,27,47.25
+2026-03-05,Thursday,Sunny,12.9,HOT CHOCOLATE,Drinks,1.5,20,30.0
+2026-03-05,Thursday,Sunny,12.9,Water Bottle,Drinks,1.0,46,46.0
+2026-03-05,Thursday,Sunny,12.9,Ice Cream Cup,Snacks,2.0,13,26.0
+2026-03-05,Thursday,Sunny,12.9,Cookie,Snacks,1.25,36,45.0
+2026-03-06,Friday,Sunny,21.6,Pizza Slice,Hot Food,3.5,102,357.0
+2026-03-06,Friday,Sunny,21.6,Chicken Wrap,Hot Food,4.0,36,144.0
+2026-03-06,Friday,Sunny,21.6,Tomato Soup,Hot Food,2.5,8,20.0
+2026-03-06,Friday,sunny,21.6,Garden Salad,Cold Food,3.0,22,66.0
+2026-03-06,Friday,Sunny,21.6,Iced Lemon Tea,Drinks,1.75,45,78.75
+2026-03-06,Friday,Sunny,21.6,Hot Chocolate,Drinks,1.5,10,15.0
+2026-03-06,Friday,Sunny,21.6,Water Bottle,Drinks,1.0,67,67.0
+2026-03-06,Friday,Sunny,21.6,Ice Cream Cup,Snacks,2.0,34,68.0
+2026-03-06,Friday,Sunny,,Cookie,Snacks,1.25,38,47.5
+2026-03-09,Monday,Hot,26.4,Pizza Slice,Hot Food,3.5,62,217.0
+2026-03-09,Monday,Hot ,26.4,Chicken Wrap,Hot Food,4.0,37,148.0
+2026-03-09,Monday,Hot,26.4,Tomato Soup,Hot Food,2.5,6,15.0
+2026-03-09,Monday,Hot,26.4,Garden Salad,Cold Food,3.0,29,87.0
+2026-03-09,Monday,Hot,26.4,Iced Lemon Tea,Drinks,1.75,59,103.25
+2026-03-09,Monday,Hot,26.4,Hot Chocolate,Drinks,1.5,6,9.0
+2026-03-09,Monday,Hot,26.4,Water Bottle,Drinks,1.0,75,75.0
+2026-03-09,Monday,Hot,26.4,Ice Cream Cup,Snacks,2.0,40,80.0
+2026-03-09,Monday,Hot,26.4,Cookie,Snacks,1.25,32,40.0
+2026-03-10,Tuesday,Sunny,21.4,Pizza Slice,Hot Food,3.5,42,147.0
+2026-03-10,Tuesday,Sunny,21.4,Chicken Wrap,Hot Food,4.0,34,136.0
+2026-03-10,Tuesday,Sunny,21.4,Tomato Soup,Hot Food,2.5,13,32.5
+2026-03-10,Tuesday,Sunny,21.4,Garden Salad,Cold Food,3.0,26,78.0
+2026-03-10,Tuesday,Sunny,21.4,Iced Lemon Tea,Drinks,1.75,48,84.0
+2026-03-10,Tuesday,Sunny,21.4,Hot Chocolate,Drinks,1.5,11,16.5
+2026-03-10,Tuesday,Sunny,21.4,Water Bottle,Drinks,1.0,64,64.0
+2026-03-10,Tuesday,Sunny,21.4,Ice Cream Cup,Snacks,2.0,30,60.0
+2026-03-10,Tuesday,Sunny,21.4,Cookie,Snacks,1.25,24,30.0
+2026-03-11,Wednesday,Sunny,20.9,Pizza Slice,Hot Food,3.5,53,185.5
+2026-03-11,Wednesday,Sunny,20.9,Chicken Wrap,Hot Food,4.0,41,164.0
+2026-03-11,Wednesday,Sunny,20.9,Tomato Soup,Hot Food,2.5,13,32.5
+2026-03-11,Wednesday,Sunny,20.9,Garden Salad,Cold Food,3.0,30,90.0
+2026-03-11,Wednesday,sunny,20.9,Iced Lemon Tea,Drinks,1.75,42,73.5
+2026-03-11,Wednesday,Sunny,20.9,Hot Chocolate,Drinks,1.5,12,18.0
+2026-03-11,Wednesday,Sunny,20.9,Water Bottle,Drinks,1.0,53,53.0
+2026-03-11,Wednesday,Sunny,20.9,Ice Cream Cup,Snacks,2.0,30,60.0
+2026-03-11,Wednesday,Sunny,20.9,Cookie,Snacks,1.25,38,47.5
+2026-03-12,Thursday,Sunny,20.3,Pizza Slice,Hot Food,3.5,56,196.0
+2026-03-12,Thursday,Sunny,20.3,Chicken Wrap,Hot Food,4.0,40,160.0
+2026-03-12,Thursday,Sunny,20.3,tomato soup,Hot Food,2.5,16,40.0
+2026-03-12,Thursday,Sunny,20.3,Garden Salad,Cold Food,3.0,24,72.0
+2026-03-12,Thursday,Sunny,20.3,Iced Lemon Tea,Drinks,1.75,46,80.5
+2026-03-12,Thursday,Sunny,20.3,Hot Chocolate,Drinks,1.5,13,19.5
+2026-03-12,Thursday,Sunny,20.3,Water Bottle,Drinks,1.0,63,63.0
+2026-03-12,Thursday,Sunny,20.3,Ice Cream Cup,Snacks,2.0,24,48.0
+2026-03-12,Thursday,Sunny,20.3,Cookie,Snacks,1.25,38,47.5
+2026-03-13,Friday,Hot,24.6,pizza slice,Hot Food,3.5,86,301.0
+2026-03-13,Friday,Hot,24.6,Chicken Wrap,Hot Food,4.0,35,140.0
+2026-03-13,Friday,Hot,24.6,Tomato Soup,Hot Food,2.5,10,25.0
+2026-03-13,Friday,Hot,24.6,Garden Salad,Cold Food,3.0,29,87.0
+2026-03-13,Friday,Hot,24.6,Iced Lemon Tea,Drinks,1.75,61,106.75
+2026-03-13,Friday,Hot,24.6,Hot Chocolate,Drinks,1.5,2,3.0
+2026-03-13,Friday,Hot,24.6,WATER BOTTLE,Drinks,1.0,69,69.0
+2026-03-13,Friday,Hot,24.6,ICE CREAM CUP,Snacks,2.0,36,72.0
+2026-03-13,Friday,Hot,24.6,Cookie,Snacks,1.25,36,45.0
+2026-03-16,Monday,Hot,25.8,Pizza Slice,Hot Food,3.5,56,196.0
+2026-03-16,Monday,Hot,25.8,Chicken Wrap,Hot Food,4.0,42,168.0
+2026-03-16,Monday,Hot,25.8,Tomato Soup,Hot Food,2.5,9,22.5
+2026-03-16,Monday,Hot,25.8,Garden Salad,Cold Food,3.0,31,93.0
+2026-03-16,Monday,Hot,25.8,Iced Lemon Tea,Drinks,1.75,56,98.0
+2026-03-16,Monday,Hot,25.8,Hot Chocolate,Drinks,1.5,3,4.5
+2026-03-16,Monday,Hot,25.8,Water Bottle,Drinks,1.0,73,73.0
+2026-03-16,Monday,Hot,25.8,Ice Cream Cup,Snacks,2.0,39,78.0
+2026-03-16,Monday,Hot,25.8,Cookie,Snacks,1.25,37,46.25
+2026-03-17,Tuesday,Rainy,25.3,Pizza Slice,Hot Food,3.5,60,210.0
+2026-03-17,Tuesday,Rainy,25.3,Chicken Wrap,Hot Food,4.0,39,156.0
+2026-03-17,Tuesday,Rainy,25.3,Tomato Soup,Hot Food,2.5,23,57.5
+2026-03-17,Tuesday,Rainy,25.3,Garden Salad,Cold Food,3.0,19,57.0
+2026-03-17,Tuesday,Rainy,25.3,Iced Lemon Tea,Drinks,1.75,40,70.0
+2026-03-17,Tuesday,Rainy,25.3,HOT CHOCOLATE,Drinks,1.5,14,21.0
+2026-03-17,Tuesday,Rainy,25.3,Water Bottle,Drinks,1.0,60,60.0
+2026-03-17,Tuesday,Rainy,25.3,Ice Cream Cup,Snacks,2.0,28,56.0
+2026-03-17,Tuesday,Rainy,25.3,Cookie,Snacks,1.25,39,48.75
+2026-03-18,Wednesday,Sunny,22.5,Pizza Slice,Hot Food,3.5,58,203.0
+2026-03-18,Wednesday,Sunny,22.5,chicken wrap,Hot Food,4.0,41,164.0
+2026-03-18,Wednesday,Sunny,22.5,Tomato Soup,Hot Food,2.5,7,17.5
+2026-03-18,Wednesday,SUNNY,22.5,Garden Salad,Cold Food,3.0,30,90.0
+2026-03-18,Wednesday,Sunny,22.5,Iced Lemon Tea,Drinks,1.75,49,85.75
+2026-03-18,Wednesday,SUNNY,22.5,Hot Chocolate,Drinks,1.5,8,12.0
+2026-03-18,Wednesday,Sunny,22.5,Water Bottle,Drinks,1.0,50,50.0
+2026-03-18,Wednesday,Sunny,22.5,Ice Cream Cup,Snacks,2.0,32,64.0
+2026-03-18,Wednesday,Sunny,22.5,Cookie,Snacks,1.25,35,43.75
+2026-03-19,Thursday,Sunny,15.8,Pizza Slice,Hot Food,3.5,51,178.5
+2026-03-19,Thursday,Sunny,15.8,Chicken Wrap,Hot Food,4.0,44,176.0
+2026-03-19,Thursday,sunny,15.8,Tomato Soup,Hot Food,2.5,14,35.0
+2026-03-19,Thursday,Sunny,15.8,Garden Salad,Cold Food,3.0,27,81.0
+2026-03-19,Thursday,Sunny,15.8,Iced Lemon Tea,Drinks,1.75,30,52.5
+2026-03-19,Thursday,Sunny,15.8,Hot Chocolate,Drinks,1.5,17,25.5
+2026-03-19,Thursday,Sunny,15.8,Water Bottle,Drinks,1.0,52,52.0
+2026-03-19,Thursday,Sunny,15.8,Ice Cream Cup,Snacks,2.0,15,30.0
+2026-03-19,Thursday,Sunny,15.8,Cookie,Snacks,1.25,39,48.75
+2026-03-19,Thursday,Sunny,15.8,Cookie,Snacks,1.25,39,48.75
+2026-03-20,Friday,Sunny,18.3,Pizza Slice,Hot Food,3.5,97,339.5
+2026-03-20,Friday,Sunny,18.3,Chicken Wrap,Hot Food,4.0,39,156.0
+2026-03-20,Friday,Sunny,18.3,Tomato Soup,Hot Food,2.5,15,37.5
+2026-03-20,Friday,Sunny,18.3,Garden Salad,Cold Food,3.0,20,60.0
+2026-03-20,Friday,Sunny,18.3,Iced Lemon Tea,Drinks,1.75,40,70.0
+2026-03-20,Friday,sunny,18.3,Hot Chocolate,Drinks,1.5,14,21.0
+2026-03-20,Friday,Sunny,18.3,Water Bottle,Drinks,1.0,61,61.0
+2026-03-20,Friday,Sunny,18.3,Ice Cream Cup,Snacks,2.0,23,46.0
+2026-03-20,Friday,Sunny,18.3,Cookie,Snacks,1.25,38,47.5
+2026-03-23,Monday,Sunny,22.8,Pizza Slice,Hot Food,3.5,52,182.0
+2026-03-23,Monday,Sunny,22.8,Chicken Wrap,Hot Food,4.0,35,140.0
+2026-03-23,Monday,Sunny,22.8,Tomato Soup,Hot Food,2.5,8,20.0
+2026-03-23,Monday,Sunny,22.8,Garden Salad,Cold Food,3.0,26,78.0
+2026-03-23,Monday,Sunny,22.8,Iced Lemon Tea,Drinks,1.75,47,82.25
+2026-03-23,Monday,Sunny,,Hot Chocolate,Drinks,1.5,12,18.0
+2026-03-23,Monday,Sunny,22.8,Water Bottle,Drinks,1.0,56,56.0
+2026-03-23,Monday,Sunny,22.8,Ice Cream Cup,Snacks,2.0,32,64.0
+2026-03-23,Monday,Sunny,22.8,Cookie,Snacks,1.25,30,37.5
+2026-03-24,Tuesday,Rainy,26.0,Pizza Slice,Hot Food,3.5,64,224.0
+2026-03-24,Tuesday,Rainy,26.0,Chicken Wrap,Hot Food,4.0,50,200.0
+2026-03-24,Tuesday,Rainy,26.0,Tomato Soup,Hot Food,2.5,24,60.0
+2026-03-24,Tuesday,Rainy,26.0,Garden Salad,Cold Food,3.0,22,66.0
+2026-03-24,Tuesday,Rainy,26.0,Iced Lemon Tea,Drinks,1.75,44,77.0
+2026-03-24,Tuesday,Rainy,26.0,Hot Chocolate,Drinks,1.5,18,27.0
+2026-03-24,Tuesday,Rainy,26.0,Water Bottle,Drinks,1.0,63,63.0
+2026-03-24,Tuesday,Rainy,26.0,Ice Cream Cup,Snacks,2.0,30,60.0
+2026-03-24,Tuesday,Rainy,26.0,Cookie,Snacks,1.25,43,53.75
+2026-03-25,Wednesday,HOT,29.8,Pizza Slice,Hot Food,3.5,69,241.5
+2026-03-25,Wednesday,Hot,29.8,Chicken Wrap,Hot Food,4.0,31,124.0
+2026-03-25,Wednesday,Hot,29.8,Tomato Soup,Hot Food,2.5,0,0.0
+2026-03-25,Wednesday,Hot,29.8,Garden Salad,Cold Food,3.0,33,99.0
+2026-03-25,Wednesday,Hot,29.8,Iced Lemon Tea,Drinks,1.75,75,131.25
+2026-03-25,Wednesday,Hot,,Hot Chocolate,Drinks,1.5,0,0.0
+2026-03-25,Wednesday,Hot,29.8,Water Bottle,Drinks,1.0,83,83.0
+2026-03-25,Wednesday,Hot,29.8,Ice Cream Cup,Snacks,2.0,49,98.0
+2026-03-25,Wednesday,Hot,29.8,Cookie ,Snacks,1.25,31,38.75
+2026-03-26,Thursday,Sunny,19.0,Pizza Slice,Hot Food,3.5,53,185.5
+2026-03-26,Thursday,Sunny,19.0,Chicken Wrap,Hot Food,4.0,37,148.0
+2026-03-26,Thursday,Sunny,19.0,Tomato Soup,Hot Food,2.5,16,40.0
+2026-03-26,Thursday,Sunny,19.0,Garden Salad,Cold Food,3.0,26,78.0
+2026-03-26,Thursday,Sunny,19.0,Iced Lemon Tea,Drinks,1.75,39,68.25
+2026-03-26,Thursday,Sunny,19.0,Hot Chocolate,Drinks,1.5,13,19.5
+2026-03-26,Thursday,Sunny,19.0,Water Bottle,Drinks,1.0,54,54.0
+2026-03-26,Thursday,Sunny,19.0,Ice Cream Cup,Snacks,2.0,23,46.0
+2026-03-26,Thursday,Sunny,19.0,Cookie,Snacks,1.25,40,50.0
+2026-03-27,Friday,Sunny,18.6,Pizza Slice,Hot Food,3.5,92,322.0
+2026-03-27,Friday,Sunny,18.6,Chicken Wrap,Hot Food,4.0,42,168.0
+2026-03-27,Friday,Sunny,18.6,Tomato Soup,Hot Food,2.5,13,32.5
+2026-03-27,Friday,Sunny,18.6,Garden Salad,Cold Food,3.0,24,72.0
+2026-03-27,Friday,Sunny,18.6,Iced Lemon Tea,Drinks,1.75,45,78.75
+2026-03-27,Friday,Sunny,18.6,Hot Chocolate,Drinks,1.5,20,30.0
+2026-03-27,Friday,Sunny,18.6,Water Bottle,Drinks,1.0,60,60.0
+2026-03-27,Friday,Sunny,18.6,Ice Cream Cup,Snacks,2.0,29,58.0
+2026-03-27,Friday,Sunny,18.6,Cookie,Snacks,1.25,35,43.75
+2026-03-30,Monday,SUNNY,23.7,Pizza Slice,Hot Food,3.5,54,189.0
+2026-03-30,Monday,Sunny,23.7,Chicken Wrap,Hot Food,4.0,34,136.0
+2026-03-30,Monday,Sunny,23.7,Tomato Soup,Hot Food,2.5,8,20.0
+2026-03-30,Monday,Sunny,23.7,Garden Salad,Cold Food,3.0,24,72.0
+2026-03-30,Monday,Sunny,23.7,Iced Lemon Tea,Drinks,1.75,50,87.5
+2026-03-30,Monday,Sunny,23.7,Hot Chocolate,Drinks,1.5,5,7.5
+2026-03-30,Monday,Sunny,23.7,Water Bottle,Drinks,1.0,70,70.0
+2026-03-30,Monday,Sunny,23.7,Ice Cream Cup,Snacks,2.0,35,70.0
+2026-03-30,Monday,Sunny,23.7,Cookie,Snacks,1.25,40,50.0
+2026-03-31,Tuesday,Sunny,21.1,Pizza Slice,Hot Food,3.5,50,175.0
+2026-03-31,Tuesday,Sunny,21.1,Chicken Wrap,Hot Food,4.0,38,152.0
+2026-03-31,Tuesday,Sunny,21.1,Tomato Soup,Hot Food,2.5,10,25.0
+2026-03-31,Tuesday,Sunny,21.1,Garden Salad,Cold Food,3.0,26,78.0
+2026-03-31,Tuesday,Sunny,21.1,Iced Lemon Tea,Drinks,1.75,46,80.5
+2026-03-31,Tuesday,Sunny,21.1,Hot Chocolate,Drinks,1.5,8,12.0
+2026-03-31,Tuesday,Sunny,21.1,Water Bottle ,Drinks,1.0,64,64.0
+2026-03-31,Tuesday,Sunny,21.1,Ice Cream Cup,Snacks,2.0,30,60.0
+2026-03-31,Tuesday,Sunny,21.1,Cookie,Snacks,1.25,34,42.5
+2026-04-01,Wednesday,Hot,24.5,Pizza Slice,Hot Food,3.5,59,206.5
+2026-04-01,Wednesday,Hot,24.5,Chicken Wrap,Hot Food,4.0,41,164.0
+2026-04-01,Wednesday,HOT,24.5,Tomato Soup,Hot Food,2.5,7,17.5
+2026-04-01,Wednesday,Hot,24.5,Garden Salad,Cold Food,3.0,30,90.0
+2026-04-01,Wednesday,Hot,24.5,iced lemon tea,Drinks,1.75,62,108.5
+2026-04-01,Wednesday,Hot,24.5,Hot Chocolate,Drinks,1.5,0,0.0
+2026-04-01,Wednesday,Hot,24.5,Water Bottle,Drinks,1.0,72,72.0
+2026-04-01,Wednesday,Hot,24.5,Ice Cream Cup,Snacks,2.0,35,70.0
+2026-04-01,Wednesday,Hot,24.5,Cookie,Snacks,1.25,38,47.5
+2026-04-02,Thursday,Hot,28.8,Pizza Slice,Hot Food,3.5,51,178.5
+2026-04-02,Thursday,Hot,28.8,Chicken Wrap,Hot Food,4.0,28,112.0
+2026-04-02,Thursday,Hot,28.8,Tomato Soup,Hot Food,2.5,0,0.0
+2026-04-02,Thursday,hot,28.8,Garden Salad,Cold Food,3.0,32,96.0
+2026-04-02,Thursday,Hot,28.8,iced lemon tea,Drinks,1.75,64,112.0
+2026-04-02,Thursday,Hot ,28.8,Hot Chocolate,Drinks,1.5,0,0.0
+2026-04-02,Thursday,Hot,28.8,Water Bottle,Drinks,1.0,76,76.0
+2026-04-02,Thursday,Hot,28.8,Ice Cream Cup,Snacks,2.0,44,88.0
+2026-04-02,Thursday,Hot,28.8,Cookie,Snacks,1.25,29,36.25
+2026-04-03,Friday,Hot,24.9,Pizza Slice,Hot Food,3.5,92,322.0
+2026-04-03,Friday,Hot ,24.9,Chicken Wrap,Hot Food,4.0,39,156.0
+2026-04-03,Friday,Hot,24.9,Tomato Soup,Hot Food,2.5,7,17.5
+2026-04-03,Friday,Hot,24.9,Garden Salad,Cold Food,3.0,27,81.0
+2026-04-03,Friday,Hot,24.9,Iced Lemon Tea,Drinks,1.75,59,103.25
+2026-04-03,Friday,Hot,24.9,Hot Chocolate,Drinks,1.5,3,4.5
+2026-04-03,Friday,Hot,24.9,Water Bottle,Drinks,1.0,75,75.0
+2026-04-03,Friday,Hot,24.9,Ice Cream Cup,Snacks,2.0,40,80.0
+2026-04-03,Friday,Hot,24.9,Cookie,Snacks,1.25,41,51.25
+2026-04-06,Monday,SUNNY,20.6,Pizza Slice,Hot Food,3.5,45,157.5
+2026-04-06,Monday,Sunny,20.6,Chicken Wrap,Hot Food,4.0,48,192.0
+2026-04-06,Monday,Sunny,20.6,Tomato Soup,Hot Food,2.5,15,37.5
+2026-04-06,Monday,Sunny,20.6,Garden Salad,Cold Food,3.0,26,78.0
+2026-04-06,Monday,Sunny,20.6,Iced Lemon Tea,Drinks,1.75,45,78.75
+2026-04-06,Monday,Sunny,20.6,Hot Chocolate,Drinks,1.5,18,27.0
+2026-04-06,Monday,Sunny,20.6,Water Bottle,Drinks,1.0,60,60.0
+2026-04-06,Monday,Sunny,20.6,Ice Cream Cup,Snacks,2.0,27,54.0
+2026-04-06,Monday,Sunny,20.6,Cookie,Snacks,1.25,40,50.0
+2026-04-07,Tuesday,Sunny,20.3,Pizza Slice,Hot Food,3.5,57,199.5
+2026-04-07,Tuesday,Sunny,20.3,Chicken Wrap,Hot Food,4.0,40,160.0
+2026-04-07,Tuesday,Sunny ,20.3,Tomato Soup,Hot Food,2.5,14,35.0
+2026-04-07,Tuesday,Sunny,20.3,Garden Salad,Cold Food,3.0,28,84.0
+2026-04-07,Tuesday,Sunny,20.3,Iced Lemon Tea,Drinks,1.75,43,75.25
+2026-04-07,Tuesday,Sunny,20.3,Hot Chocolate,Drinks,1.5,10,15.0
+2026-04-07,Tuesday,Sunny,20.3,Water Bottle,Drinks,1.0,52,52.0
+2026-04-07,Tuesday,Sunny,20.3,Ice Cream Cup,Snacks,2.0,29,58.0
+2026-04-07,Tuesday,Sunny,20.3,Cookie,Snacks,1.25,33,41.25
+2026-04-08,Wednesday,Hot ,25.1,Pizza Slice,Hot Food,3.5,62,217.0
+2026-04-08,Wednesday,Hot,25.1,Chicken Wrap,Hot Food,4.0,41,164.0
+2026-04-08,Wednesday,Hot,25.1,Tomato Soup,Hot Food,2.5,6,15.0
+2026-04-08,Wednesday,Hot,25.1,Garden Salad,Cold Food,3.0,29,87.0
+2026-04-08,Wednesday,Hot,25.1,Iced Lemon Tea,Drinks,1.75,54,94.5
+2026-04-08,Wednesday,Hot,25.1,Hot Chocolate,Drinks,1.5,4,6.0
+2026-04-08,Wednesday,Hot,25.1,Water Bottle,Drinks,1.0,63,63.0
+2026-04-08,Wednesday,Hot,25.1,Ice Cream Cup,Snacks,2.0,36,72.0
+2026-04-08,Wednesday,Hot,25.1,Cookie ,Snacks,1.25,29,36.25
+2026-04-09,Thursday,Hot,26.0,Pizza Slice,Hot Food,3.5,54,189.0
+2026-04-09,Thursday,Hot,26.0,Chicken Wrap,Hot Food,4.0,35,140.0
+2026-04-09,Thursday,Hot,26.0,Tomato Soup,Hot Food,2.5,5,12.5
+2026-04-09,Thursday,Hot,26.0,Garden Salad,Cold Food,3.0,28,84.0
+2026-04-09,Thursday,Hot,26.0,Iced Lemon Tea,Drinks,1.75,55,96.25
+2026-04-09,Thursday,Hot,26.0,Hot Chocolate,Drinks,1.5,5,7.5
+2026-04-09,Thursday,Hot,26.0,Water Bottle,Drinks,1.0,67,67.0
+2026-04-09,Thursday,Hot,26.0,Ice Cream Cup,Snacks,2.0,36,72.0
+2026-04-09,Thursday,Hot,,Cookie,Snacks,1.25,36,45.0
+2026-04-10,Friday,Hot,28.9,PIZZA SLICE,Hot Food,3.5,107,374.5
+2026-04-10,Friday,Hot,28.9,Chicken Wrap,Hot Food,4.0,38,152.0
+2026-04-10,Friday,Hot,28.9,Tomato Soup,Hot Food,2.5,2,5.0
+2026-04-10,Friday,Hot,28.9,Garden Salad,Cold Food,3.0,37,111.0
+2026-04-10,Friday,Hot,28.9,Iced Lemon Tea,Drinks,1.75,61,106.75
+2026-04-10,Friday,Hot,28.9,Hot Chocolate,Drinks,1.5,0,0.0
+2026-04-10,Friday,Hot,28.9,Water Bottle ,Drinks,1.0,78,78.0
+2026-04-10,Friday,Hot,28.9,Ice Cream Cup,Snacks,2.0,45,90.0
+2026-04-10,Friday,Hot,28.9,Cookie ,Snacks,1.25,39,48.75
+2026-04-13,Monday,Hot,29.0,Pizza Slice,Hot Food,3.5,53,185.5
+2026-04-13,Monday,Hot,29.0,Chicken Wrap,Hot Food,4.0,40,160.0
+2026-04-13,Monday,Hot,29.0,Tomato Soup,Hot Food,2.5,3,7.5
+2026-04-13,Monday,Hot,29.0,Garden Salad,Cold Food,3.0,27,81.0
+2026-04-13,Monday,Hot,29.0,Iced Lemon Tea,Drinks,1.75,70,122.5
+2026-04-13,Monday,Hot,29.0,Hot Chocolate,Drinks,1.5,1,1.5
+2026-04-13,Monday,Hot,29.0,Water Bottle,Drinks,1.0,67,67.0
+2026-04-13,Monday,Hot,29.0,Ice Cream Cup,Snacks,2.0,46,92.0
+2026-04-13,Monday,Hot,29.0,Cookie ,Snacks,1.25,36,45.0
+2026-04-14,Tuesday,Rainy,25.3,Pizza Slice,Hot Food,3.5,65,227.5
+2026-04-14,Tuesday,Rainy,25.3,Chicken Wrap,Hot Food,4.0,34,136.0
+2026-04-14,Tuesday,Rainy,25.3,Tomato Soup,Hot Food,2.5,22,55.0
+2026-04-14,Tuesday,Rainy,25.3,Garden Salad,Cold Food,3.0,28,84.0
+2026-04-14,Tuesday,Rainy,25.3,Iced Lemon Tea,Drinks,1.75,53,92.75
+2026-04-14,Tuesday,RAINY,25.3,Hot Chocolate,Drinks,1.5,16,24.0
+2026-04-14,Tuesday,Rainy,25.3,Water Bottle,Drinks,1.0,65,65.0
+2026-04-14,Tuesday,Rainy,25.3,Ice Cream Cup,Snacks,2.0,29,58.0
+2026-04-14,Tuesday,Rainy,,Cookie,Snacks,1.25,31,38.75
+2026-04-15,Wednesday,Sunny,23.5,Pizza Slice,Hot Food,3.5,55,192.5
+2026-04-15,Wednesday,Sunny,23.5,Chicken Wrap,Hot Food,4.0,43,172.0
+2026-04-15,Wednesday,Sunny,23.5,Tomato Soup,Hot Food,2.5,10,25.0
+2026-04-15,Wednesday,Sunny,23.5,Garden Salad,Cold Food,3.0,29,87.0
+2026-04-15,Wednesday,Sunny,23.5,ICED LEMON TEA,Drinks,1.75,51,89.25
+2026-04-15,Wednesday,Sunny,23.5,Hot Chocolate,Drinks,1.5,6,9.0
+2026-04-15,Wednesday,Sunny,23.5,Water Bottle,Drinks,1.0,75,75.0
+2026-04-15,Wednesday,Sunny,23.5,Ice Cream Cup,Snacks,2.0,33,66.0
+2026-04-15,Wednesday,SUNNY,23.5,Cookie,Snacks,1.25,27,33.75
+2026-04-16,Thursday,Hot,26.6,Pizza Slice,Hot Food,3.5,63,220.5
+2026-04-16,Thursday,Hot,26.6,Chicken Wrap,Hot Food,4.0,42,168.0
+2026-04-16,Thursday,Hot,26.6,Tomato Soup,Hot Food,2.5,6,15.0
+2026-04-16,Thursday,Hot,26.6,Garden Salad,Cold Food,3.0,31,93.0
+2026-04-16,Thursday,Hot,26.6,Iced Lemon Tea,Drinks,1.75,61,106.75
+2026-04-16,Thursday,Hot,26.6,Hot Chocolate,Drinks,1.5,4,6.0
+2026-04-16,Thursday,Hot,26.6,Water Bottle,Drinks,1.0,70,70.0
+2026-04-16,Thursday,Hot,26.6,Ice Cream Cup,Snacks,2.0,39,78.0
+2026-04-16,Thursday,Hot,26.6,Cookie,Snacks,1.25,29,36.25
+2026-04-17,Friday,Sunny,22.1,Pizza Slice,Hot Food,3.5,93,325.5
+2026-04-17,Friday,Sunny,22.1,Chicken Wrap,Hot Food,4.0,41,164.0
+2026-04-17,Friday,Sunny,22.1,Tomato Soup,Hot Food,2.5,6,15.0
+2026-04-17,Friday,Sunny,22.1,Garden Salad,Cold Food,3.0,24,72.0
+2026-04-17,Friday,Sunny,22.1,Iced Lemon Tea,Drinks,1.75,54,94.5
+2026-04-17,Friday,Sunny,22.1,Hot Chocolate,Drinks,1.5,8,12.0
+2026-04-17,Friday,Sunny,22.1,Water Bottle,Drinks,1.0,67,67.0
+2026-04-17,Friday,Sunny,22.1,Ice Cream Cup,Snacks,2.0,33,66.0
+2026-04-17,Friday,Sunny,22.1,Cookie,Snacks,1.25,34,42.5
+2026-04-20,Monday,Hot,24.1,Pizza Slice,Hot Food,3.5,51,178.5
+2026-04-20,Monday,Hot,24.1,Chicken Wrap,Hot Food,4.0,34,136.0
+2026-04-20,Monday,Hot,24.1,Tomato Soup,Hot Food,2.5,5,12.5
+2026-04-20,Monday,Hot,24.1,Garden Salad,Cold Food,3.0,31,93.0
+2026-04-20,Monday,Hot,24.1,Iced Lemon Tea,Drinks,1.75,57,99.75
+2026-04-20,Monday,Hot,24.1,Hot Chocolate,Drinks,1.5,3,4.5
+2026-04-20,Monday,Hot,24.1,Water Bottle,Drinks,1.0,53,53.0
+2026-04-20,Monday,Hot,24.1,Ice Cream Cup,Snacks,2.0,32,64.0
+2026-04-20,Monday,Hot ,24.1,Cookie,Snacks,1.25,30,37.5
+2026-04-21,Tuesday,Hot,29.1,Pizza Slice,Hot Food,3.5,56,196.0
+2026-04-21,Tuesday,Hot,29.1,Chicken Wrap,Hot Food,4.0,33,132.0
+2026-04-21,Tuesday,Hot,,TOMATO SOUP,Hot Food,2.5,1,2.5
+2026-04-21,Tuesday,Hot,29.1,Garden Salad,Cold Food,3.0,34,102.0
+2026-04-21,Tuesday,HOT,29.1,Iced Lemon Tea,Drinks,1.75,64,112.0
+2026-04-21,Tuesday,Hot,29.1,Hot Chocolate,Drinks,1.5,1,1.5
+2026-04-21,Tuesday,Hot,29.1,Water Bottle,Drinks,1.0,72,72.0
+2026-04-21,Tuesday,Hot,29.1,Ice Cream Cup,Snacks,2.0,45,90.0
+2026-04-21,Tuesday,Hot,29.1,Cookie,Snacks,1.25,33,41.25
+2026-04-22,Wednesday,Rainy,,Pizza Slice,Hot Food,3.5,64,224.0
+2026-04-22,Wednesday,Rainy,22.6,Chicken Wrap,Hot Food,4.0,39,156.0
+2026-04-22,Wednesday,Rainy,22.6,Tomato Soup,Hot Food,2.5,28,70.0
+2026-04-22,Wednesday,Rainy,22.6,Garden Salad,Cold Food,3.0,26,78.0
+2026-04-22,Wednesday,rainy,22.6,Iced Lemon Tea,Drinks,1.75,43,75.25
+2026-04-22,Wednesday,rainy,22.6,hot chocolate,Drinks,1.5,22,33.0
+2026-04-22,Wednesday,Rainy,22.6,Water Bottle,Drinks,1.0,64,64.0
+2026-04-22,Wednesday,Rainy,,Ice Cream Cup,Snacks,2.0,20,40.0
+2026-04-22,Wednesday,Rainy,22.6,Cookie,Snacks,1.25,40,50.0
+2026-04-22,Wednesday,Rainy,22.6,Tomato Soup,Hot Food,2.5,28,70.0
+2026-04-23,Thursday,Hot,28.8,Pizza Slice,Hot Food,3.5,63,220.5
+2026-04-23,Thursday,Hot,28.8,Chicken Wrap,Hot Food,4.0,42,168.0
+2026-04-23,Thursday,Hot,28.8,Tomato Soup,Hot Food,2.5,4,10.0
+2026-04-23,Thursday,Hot,28.8,Garden Salad,Cold Food,3.0,36,108.0
+2026-04-23,Thursday,Hot,28.8,Iced Lemon Tea,Drinks,1.75,67,117.25
+2026-04-23,Thursday,HOT,28.8,Hot Chocolate,Drinks,1.5,0,0.0
+2026-04-23,Thursday,Hot,28.8,Water Bottle,Drinks,1.0,79,79.0
+2026-04-23,Thursday,Hot,28.8,Ice Cream Cup,Snacks,2.0,41,82.0
+2026-04-23,Thursday,Hot,28.8,Cookie,Snacks,1.25,29,36.25
+2026-04-24,Friday,Sunny,20.7,Pizza Slice,Hot Food,3.5,94,329.0
+2026-04-24,Friday,Sunny,20.7,Chicken Wrap,Hot Food,4.0,40,160.0
+2026-04-24,Friday,Sunny,20.7,Tomato Soup,Hot Food,2.5,12,30.0
+2026-04-24,Friday,Sunny,,Garden Salad,Cold Food,3.0,22,66.0
+2026-04-24,Friday,Sunny,20.7,Iced Lemon Tea,Drinks,1.75,49,85.75
+2026-04-24,Friday,Sunny,20.7,Hot Chocolate,Drinks,1.5,11,16.5
+2026-04-24,Friday,Sunny,20.7,Water Bottle,Drinks,1.0,62,62.0
+2026-04-24,Friday,Sunny,20.7,Ice Cream Cup,Snacks,2.0,31,62.0
+2026-04-24,Friday,Sunny,20.7,Cookie,Snacks,1.25,37,46.25
+2026-04-24,Friday,Sunny,20.7,Ice Cream Cup,Snacks,2.0,31,62.0
+2026-04-27,Monday,Rainy,24.2,Pizza Slice,Hot Food,3.5,71,248.5
+2026-04-27,Monday,Rainy,24.2,Chicken Wrap,Hot Food,4.0,38,152.0
+2026-04-27,Monday,Rainy,24.2,Tomato Soup,Hot Food,2.5,24,60.0
+2026-04-27,Monday,Rainy,24.2,Garden Salad,Cold Food,3.0,22,66.0
+2026-04-27,Monday,Rainy,24.2,Iced Lemon Tea,Drinks,1.75,39,68.25
+2026-04-27,Monday,Rainy,24.2,Hot Chocolate,Drinks,1.5,21,31.5
+2026-04-27,Monday,Rainy,24.2,Water Bottle,Drinks,1.0,66,66.0
+2026-04-27,Monday,Rainy,24.2,Ice Cream Cup,Snacks,2.0,25,50.0
+2026-04-27,Monday,Rainy,24.2,Cookie,Snacks,1.25,43,53.75
+2026-04-28,Tuesday,Rainy,26.9,Pizza Slice,Hot Food,3.5,65,227.5
+2026-04-28,Tuesday,Rainy,26.9,Chicken Wrap,Hot Food,4.0,33,132.0
+2026-04-28,Tuesday,Rainy,26.9,Tomato Soup,Hot Food,2.5,23,57.5
+2026-04-28,Tuesday,Rainy,26.9,Garden Salad,Cold Food,3.0,25,75.0
+2026-04-28,Tuesday,Rainy,26.9,Iced Lemon Tea,Drinks,1.75,52,91.0
+2026-04-28,Tuesday,Rainy,26.9,Hot Chocolate,Drinks,1.5,15,22.5
+2026-04-28,Tuesday,Rainy,26.9,WATER BOTTLE,Drinks,1.0,68,68.0
+2026-04-28,Tuesday,Rainy,26.9,Ice Cream Cup,Snacks,2.0,34,68.0
+2026-04-28,Tuesday,Rainy,26.9,Cookie,Snacks,1.25,39,48.75
+2026-04-29,Wednesday,Sunny,22.0,Pizza Slice,Hot Food,3.5,56,196.0
+2026-04-29,Wednesday,Sunny,22.0,Chicken Wrap,Hot Food,4.0,34,136.0
+2026-04-29,Wednesday,Sunny,22.0,Tomato Soup,Hot Food,2.5,9,22.5
+2026-04-29,Wednesday,Sunny,22.0,Garden Salad,Cold Food,3.0,27,81.0
+2026-04-29,Wednesday,Sunny,22.0,Iced Lemon Tea,Drinks,1.75,47,82.25
+2026-04-29,Wednesday,Sunny,22.0,Hot Chocolate,Drinks,1.5,10,15.0
+2026-04-29,Wednesday,Sunny ,22.0,Water Bottle,Drinks,1.0,59,59.0
+2026-04-29,Wednesday,sunny,22.0,Ice Cream Cup,Snacks,2.0,25,50.0
+2026-04-29,Wednesday,Sunny,22.0,Cookie,Snacks,1.25,39,48.75
+2026-04-30,Thursday,Sunny,23.2,Pizza Slice,Hot Food,3.5,57,199.5
+2026-04-30,Thursday,Sunny,23.2,Chicken Wrap,Hot Food,4.0,40,160.0
+2026-04-30,Thursday,Sunny,23.2,Tomato Soup,Hot Food,2.5,8,20.0
+2026-04-30,Thursday,Sunny,23.2,Garden Salad,Cold Food,3.0,25,75.0
+2026-04-30,Thursday,Sunny,23.2,ICED LEMON TEA,Drinks,1.75,48,84.0
+2026-04-30,Thursday,Sunny,23.2,Hot Chocolate,Drinks,1.5,6,9.0
+2026-04-30,Thursday,Sunny,23.2,Water Bottle,Drinks,1.0,67,67.0
+2026-04-30,Thursday,Sunny,23.2,Ice Cream Cup,Snacks,2.0,32,64.0
+2026-04-30,Thursday,Sunny,23.2,Cookie,Snacks,1.25,31,38.75
+2026-05-01,Friday,Hot,24.3,Pizza Slice,Hot Food,3.5,89,311.5
+2026-05-01,Friday,Hot,24.3,Chicken Wrap,Hot Food,4.0,39,156.0
+2026-05-01,Friday,Hot,24.3,Tomato Soup,Hot Food,2.5,9,22.5
+2026-05-01,Friday,Hot,24.3,Garden Salad,Cold Food,3.0,27,81.0
+2026-05-01,Friday,Hot,24.3,Iced Lemon Tea,Drinks,1.75,49,85.75
+2026-05-01,Friday,Hot,24.3,Hot Chocolate,Drinks,1.5,3,4.5
+2026-05-01,Friday,Hot,24.3,Water Bottle,Drinks,1.0,64,64.0
+2026-05-01,Friday,Hot,24.3,Ice Cream Cup,Snacks,2.0,40,80.0
+2026-05-01,Friday,Hot,24.3,cookie,Snacks,1.25,46,57.5
+2026-05-04,Monday,SUNNY,22.3,Pizza Slice,Hot Food,3.5,42,147.0
+2026-05-04,Monday,Sunny,,Chicken Wrap,Hot Food,4.0,38,152.0
+2026-05-04,Monday,Sunny,22.3,Tomato Soup,Hot Food,2.5,15,37.5
+2026-05-04,Monday,Sunny,22.3,Garden Salad,Cold Food,3.0,27,81.0
+2026-05-04,Monday,Sunny,22.3,Iced Lemon Tea,Drinks,1.75,53,92.75
+2026-05-04,Monday,Sunny,22.3,Hot Chocolate,Drinks,1.5,14,21.0
+2026-05-04,Monday,Sunny,22.3,Water Bottle,Drinks,1.0,53,53.0
+2026-05-04,Monday,Sunny,22.3,Ice Cream Cup,Snacks,2.0,30,60.0
+2026-05-04,Monday,Sunny,,Cookie,Snacks,1.25,38,47.5
+2026-05-05,Tuesday,Rainy,23.5,Pizza Slice,Hot Food,3.5,69,241.5
+2026-05-05,Tuesday,Rainy,23.5,chicken wrap,Hot Food,4.0,38,152.0
+2026-05-05,Tuesday,Rainy,,Tomato Soup,Hot Food,2.5,26,65.0
+2026-05-05,Tuesday,rainy,23.5,Garden Salad,Cold Food,3.0,21,63.0
+2026-05-05,Tuesday,Rainy,23.5,Iced Lemon Tea,Drinks,1.75,41,71.75
+2026-05-05,Tuesday,Rainy,23.5,Hot Chocolate,Drinks,1.5,23,34.5
+2026-05-05,Tuesday,Rainy,23.5,Water Bottle ,Drinks,1.0,54,54.0
+2026-05-05,Tuesday,Rainy,23.5,Ice Cream Cup,Snacks,2.0,26,52.0
+2026-05-05,Tuesday,Rainy,23.5,Cookie,Snacks,1.25,36,45.0
+2026-05-06,Wednesday,Hot,31.5,PIZZA SLICE,Hot Food,3.5,44,154.0
+2026-05-06,Wednesday,Hot,31.5,Chicken Wrap,Hot Food,4.0,42,168.0
+2026-05-06,Wednesday,Hot,31.5,TOMATO SOUP,Hot Food,2.5,2,5.0
+2026-05-06,Wednesday,Hot,31.5,Garden Salad,Cold Food,3.0,33,99.0
+2026-05-06,Wednesday,Hot,31.5,Iced Lemon Tea,Drinks,1.75,77,134.75
+2026-05-06,Wednesday,Hot,31.5,Hot Chocolate,Drinks,1.5,1,1.5
+2026-05-06,Wednesday,Hot,31.5,Water Bottle,Drinks,1.0,80,80.0
+2026-05-06,Wednesday,Hot,31.5,Ice Cream Cup,Snacks,2.0,49,98.0
+2026-05-06,Wednesday,Hot,31.5,Cookie,Snacks,1.25,40,50.0
+2026-05-07,Thursday,Sunny,22.9,Pizza Slice,Hot Food,3.5,58,203.0
+2026-05-07,Thursday,Sunny,22.9,Chicken Wrap,Hot Food,4.0,38,152.0
+2026-05-07,Thursday,Sunny,22.9,Tomato Soup,Hot Food,2.5,15,37.5
+2026-05-07,Thursday,Sunny,22.9,Garden Salad,Cold Food,3.0,23,69.0
+2026-05-07,Thursday,Sunny,22.9,Iced Lemon Tea,Drinks,1.75,59,103.25
+2026-05-07,Thursday,Sunny,22.9,Hot Chocolate,Drinks,1.5,9,13.5
+2026-05-07,Thursday,Sunny,,Water Bottle,Drinks,1.0,57,57.0
+2026-05-07,Thursday,Sunny,22.9,Ice Cream Cup,Snacks,2.0,33,66.0
+2026-05-07,Thursday,Sunny,22.9,Cookie,Snacks,1.25,31,38.75
+2026-05-08,Friday,Hot,29.8,Pizza Slice,Hot Food,3.5,116,406.0
+2026-05-08,Friday,Hot,29.8,Chicken Wrap,Hot Food,4.0,33,132.0
+2026-05-08,Friday,Hot,29.8,TOMATO SOUP,Hot Food,2.5,0,0.0
+2026-05-08,Friday,Hot,29.8,Garden Salad,Cold Food,3.0,29,87.0
+2026-05-08,Friday,Hot,29.8,Iced Lemon Tea,Drinks,1.75,70,122.5
+2026-05-08,Friday,Hot,29.8,Hot Chocolate,Drinks,1.5,0,0.0
+2026-05-08,Friday,Hot,29.8,Water Bottle,Drinks,1.0,78,78.0
+2026-05-08,Friday,Hot,29.8,Ice Cream Cup,Snacks,2.0,49,98.0
+2026-05-08,Friday,Hot,29.8,Cookie,Snacks,1.25,39,48.75
+2026-05-11,Monday,Sunny,23.2,Pizza Slice,Hot Food,3.5,55,192.5
+2026-05-11,Monday,sunny,23.2,Chicken Wrap,Hot Food,4.0,34,136.0
+2026-05-11,Monday,Sunny,23.2,TOMATO SOUP,Hot Food,2.5,7,17.5
+2026-05-11,Monday,Sunny,23.2,Garden Salad,Cold Food,3.0,31,93.0
+2026-05-11,Monday,Sunny,23.2,Iced Lemon Tea,Drinks,1.75,53,92.75
+2026-05-11,Monday,Sunny,23.2,Hot Chocolate,Drinks,1.5,6,9.0
+2026-05-11,Monday,Sunny,23.2,Water Bottle,Drinks,1.0,67,67.0
+2026-05-11,Monday,Sunny,23.2,Ice Cream Cup,Snacks,2.0,31,62.0
+2026-05-11,Monday,Sunny,23.2,Cookie,Snacks,1.25,35,43.75
+2026-05-12,Tuesday,Hot,29.2,Pizza Slice ,Hot Food,3.5,61,213.5
+2026-05-12,Tuesday,Hot,29.2,Chicken Wrap,Hot Food,4.0,40,160.0
+2026-05-12,Tuesday,Hot,29.2,Tomato Soup,Hot Food,2.5,3,7.5
+2026-05-12,Tuesday,Hot,29.2,Garden Salad,Cold Food,3.0,30,90.0
+2026-05-12,Tuesday,Hot,,Iced Lemon Tea,Drinks,1.75,75,131.25
+2026-05-12,Tuesday,Hot,29.2,Hot Chocolate,Drinks,1.5,4,6.0
+2026-05-12,Tuesday,Hot,29.2,Water Bottle,Drinks,1.0,67,67.0
+2026-05-12,Tuesday,Hot,,Ice Cream Cup,Snacks,2.0,44,88.0
+2026-05-12,Tuesday,Hot,29.2,Cookie,Snacks,1.25,44,55.0
+2026-05-13,Wednesday,Rainy,32.3,Pizza Slice,Hot Food,3.5,70,245.0
+2026-05-13,Wednesday,Rainy,32.3,Chicken Wrap,Hot Food,4.0,43,172.0
+2026-05-13,Wednesday,Rainy,32.3,Tomato Soup,Hot Food,2.5,17,42.5
+2026-05-13,Wednesday,Rainy,32.3,Garden Salad,Cold Food,3.0,32,96.0
+2026-05-13,Wednesday,Rainy,32.3,Iced Lemon Tea,Drinks,1.75,63,110.25
+2026-05-13,Wednesday,Rainy,32.3,Hot Chocolate,Drinks,1.5,9,13.5
+2026-05-13,Wednesday,Rainy,32.3,Water Bottle,Drinks,1.0,77,77.0
+2026-05-13,Wednesday,Rainy,32.3,Ice Cream Cup,Snacks,2.0,46,92.0
+2026-05-13,Wednesday,Rainy,,Cookie,Snacks,1.25,47,58.75
+2026-05-14,Thursday,HOT,25.0,Pizza Slice,Hot Food,3.5,49,171.5
+2026-05-14,Thursday,Hot,25.0,Chicken Wrap ,Hot Food,4.0,38,152.0
+2026-05-14,Thursday,Hot,25.0,Tomato Soup,Hot Food,2.5,5,12.5
+2026-05-14,Thursday,Hot,,Garden Salad,Cold Food,3.0,28,84.0
+2026-05-14,Thursday,Hot,25.0,Iced Lemon Tea,Drinks,1.75,56,98.0
+2026-05-14,Thursday,Hot,25.0,hot chocolate,Drinks,1.5,6,9.0
+2026-05-14,Thursday,Hot,25.0,Water Bottle,Drinks,1.0,67,67.0
+2026-05-14,Thursday,Hot,25.0,Ice Cream Cup,Snacks,2.0,35,70.0
+2026-05-14,Thursday,Hot,25.0,Cookie,Snacks,1.25,37,46.25
+2026-05-15,Friday,Rainy,25.4,Pizza Slice,Hot Food,3.5,100,350.0
+2026-05-15,Friday,Rainy,25.4,Chicken Wrap,Hot Food,4.0,38,152.0
+2026-05-15,Friday,Rainy,25.4,Tomato Soup,Hot Food,2.5,24,60.0
+2026-05-15,Friday,Rainy,25.4,Garden Salad,Cold Food,3.0,23,69.0
+2026-05-15,Friday,Rainy,25.4,Iced Lemon Tea,Drinks,1.75,38,66.5
+2026-05-15,Friday,Rainy,25.4,Hot Chocolate,Drinks,1.5,20,30.0
+2026-05-15,Friday,Rainy,25.4,Water Bottle,Drinks,1.0,74,74.0
+2026-05-15,Friday,Rainy,25.4,Ice Cream Cup,Snacks,2.0,31,62.0
+2026-05-15,Friday,Rainy,25.4,Cookie,Snacks,1.25,49,61.25
+2026-05-15,Friday,Rainy,25.4,Tomato Soup,Hot Food,2.5,24,60.0
+2026-05-18,Monday,Hot,29.0,Pizza Slice,Hot Food,3.5,56,196.0
+2026-05-18,Monday,Hot,29.0,Chicken Wrap,Hot Food,4.0,36,144.0
+2026-05-18,Monday,Hot,,Tomato Soup,Hot Food,2.5,4,10.0
+2026-05-18,Monday,Hot,29.0,Garden Salad,Cold Food,3.0,36,108.0
+2026-05-18,Monday,Hot,29.0,Iced Lemon Tea,Drinks,1.75,75,131.25
+2026-05-18,Monday,Hot ,29.0,Hot Chocolate,Drinks,1.5,2,3.0
+2026-05-18,Monday,Hot,29.0,Water Bottle,Drinks,1.0,81,81.0
+2026-05-18,Monday,Hot,29.0,Ice Cream Cup,Snacks,2.0,46,92.0
+2026-05-18,Monday,Hot,29.0,Cookie,Snacks,1.25,33,41.25
+2026-05-19,Tuesday,Sunny,19.7,Pizza Slice,Hot Food,3.5,58,203.0
+2026-05-19,Tuesday,Sunny,19.7,Chicken Wrap,Hot Food,4.0,34,136.0
+2026-05-19,Tuesday,Sunny,19.7,Tomato Soup,Hot Food,2.5,13,32.5
+2026-05-19,Tuesday,Sunny,19.7,Garden Salad,Cold Food,3.0,23,69.0
+2026-05-19,Tuesday,Sunny,19.7,Iced Lemon Tea,Drinks,1.75,37,64.75
+2026-05-19,Tuesday,Sunny,19.7,Hot Chocolate,Drinks,1.5,12,18.0
+2026-05-19,Tuesday,Sunny,19.7,Water Bottle,Drinks,1.0,61,61.0
+2026-05-19,Tuesday,Sunny,19.7,Ice Cream Cup,Snacks,2.0,24,48.0
+2026-05-19,Tuesday,Sunny,19.7,Cookie,Snacks,1.25,35,43.75
+2026-05-20,Wednesday,Sunny,16.6,Pizza Slice,Hot Food,3.5,51,178.5
+2026-05-20,Wednesday,Sunny,16.6,Chicken Wrap,Hot Food,4.0,37,148.0
+2026-05-20,Wednesday,Sunny,,Tomato Soup ,Hot Food,2.5,22,55.0
+2026-05-20,Wednesday,Sunny,16.6,Garden Salad,Cold Food,3.0,19,57.0
+2026-05-20,Wednesday,Sunny,16.6,Iced Lemon Tea,Drinks,1.75,30,52.5
+2026-05-20,Wednesday,Sunny,16.6,Hot Chocolate,Drinks,1.5,17,25.5
+2026-05-20,Wednesday,Sunny,16.6,Water Bottle,Drinks,1.0,46,46.0
+2026-05-20,Wednesday,Sunny,16.6,Ice Cream Cup,Snacks,2.0,15,30.0
+2026-05-20,Wednesday,Sunny,16.6,Cookie,Snacks,1.25,36,45.0
+2026-05-21,Thursday,Hot,25.3,Pizza Slice,Hot Food,3.5,47,164.5
+2026-05-21,Thursday,Hot,25.3,Chicken Wrap,Hot Food,4.0,38,152.0
+2026-05-21,Thursday,Hot,25.3,Tomato Soup,Hot Food,2.5,3,7.5
+2026-05-21,Thursday,Hot,25.3,Garden Salad,Cold Food,3.0,31,93.0
+2026-05-21,Thursday,Hot,25.3,Iced Lemon Tea,Drinks,1.75,61,106.75
+2026-05-21,Thursday,Hot,25.3,Hot Chocolate,Drinks,1.5,1,1.5
+2026-05-21,Thursday,Hot,25.3,Water Bottle,Drinks,1.0,69,69.0
+2026-05-21,Thursday,HOT,25.3,Ice Cream Cup,Snacks,2.0,39,78.0
+2026-05-21,Thursday,Hot,25.3,Cookie,Snacks,1.25,43,53.75
+2026-05-22,Friday,Hot,26.7,Pizza Slice,Hot Food,3.5,83,290.5
+2026-05-22,Friday,Hot,26.7,Chicken Wrap,Hot Food,4.0,40,160.0
+2026-05-22,Friday,Hot,26.7,Tomato Soup,Hot Food,2.5,7,17.5
+2026-05-22,Friday,Hot,26.7,Garden Salad,Cold Food,3.0,27,81.0
+2026-05-22,Friday,Hot,26.7,Iced Lemon Tea,Drinks,1.75,56,98.0
+2026-05-22,Friday,Hot,26.7,Hot Chocolate,Drinks,1.5,0,0.0
+2026-05-22,Friday,Hot,26.7,Water Bottle,Drinks,1.0,71,71.0
+2026-05-22,Friday,Hot,26.7,Ice Cream Cup,Snacks,2.0,41,82.0
+2026-05-22,Friday,Hot,26.7,Cookie,Snacks,1.25,39,48.75
+2026-05-25,Monday,Hot,28.9,pizza slice,Hot Food,3.5,51,178.5
+2026-05-25,Monday,Hot,28.9,Chicken Wrap,Hot Food,4.0,36,144.0
+2026-05-25,Monday,Hot,28.9,Tomato Soup,Hot Food,2.5,2,5.0
+2026-05-25,Monday,Hot,28.9,Garden Salad,Cold Food,3.0,32,96.0
+2026-05-25,Monday,Hot,28.9,Iced Lemon Tea,Drinks,1.75,71,124.25
+2026-05-25,Monday,Hot,28.9,Hot Chocolate,Drinks,1.5,2,3.0
+2026-05-25,Monday,Hot,28.9,Water Bottle,Drinks,1.0,74,74.0
+2026-05-25,Monday,Hot,28.9,Ice Cream Cup,Snacks,2.0,43,86.0
+2026-05-25,Monday,Hot,28.9,Cookie,Snacks,1.25,40,50.0
+2026-05-26,Tuesday,Rainy,26.2,Pizza Slice,Hot Food,3.5,73,255.5
+2026-05-26,Tuesday,Rainy,26.2,Chicken Wrap,Hot Food,4.0,36,144.0
+2026-05-26,Tuesday,Rainy,26.2,Tomato Soup,Hot Food,2.5,20,50.0
+2026-05-26,Tuesday,Rainy,26.2,Garden Salad,Cold Food,3.0,25,75.0
+2026-05-26,Tuesday,Rainy,26.2,Iced Lemon Tea,Drinks,1.75,53,92.75
+2026-05-26,Tuesday,Rainy,26.2,Hot Chocolate,Drinks,1.5,15,22.5
+2026-05-26,Tuesday,Rainy,26.2,Water Bottle,Drinks,1.0,67,67.0
+2026-05-26,Tuesday,Rainy,26.2,Ice Cream Cup,Snacks,2.0,32,64.0
+2026-05-26,Tuesday,Rainy,26.2,Cookie ,Snacks,1.25,41,51.25
+2026-05-27,Wednesday,Rainy,23.5,Pizza Slice,Hot Food,3.5,63,220.5
+2026-05-27,Wednesday,Rainy,23.5,Chicken Wrap,Hot Food,4.0,36,144.0
+2026-05-27,Wednesday,Rainy,,Tomato Soup,Hot Food,2.5,24,60.0
+2026-05-27,Wednesday,Rainy,23.5,Garden Salad,Cold Food,3.0,27,81.0
+2026-05-27,Wednesday,Rainy,23.5,Iced Lemon Tea,Drinks,1.75,37,64.75
+2026-05-27,Wednesday,Rainy,23.5,Hot Chocolate,Drinks,1.5,17,25.5
+2026-05-27,Wednesday,Rainy,23.5,Water Bottle,Drinks,1.0,64,64.0
+2026-05-27,Wednesday,Rainy,,Ice Cream Cup,Snacks,2.0,24,48.0
+2026-05-27,Wednesday,Rainy,23.5,Cookie,Snacks,1.25,40,50.0
+2026-05-28,Thursday,Sunny,,Pizza Slice,Hot Food,3.5,63,220.5
+2026-05-28,Thursday,Sunny,22.7,Chicken Wrap,Hot Food,4.0,39,156.0
+2026-05-28,Thursday,Sunny,22.7,Tomato Soup,Hot Food,2.5,8,20.0
+2026-05-28,Thursday,Sunny,22.7,Garden Salad,Cold Food,3.0,22,66.0
+2026-05-28,Thursday,Sunny,22.7,Iced Lemon Tea,Drinks,1.75,44,77.0
+2026-05-28,Thursday,Sunny,22.7,Hot Chocolate,Drinks,1.5,9,13.5
+2026-05-28,Thursday,Sunny,22.7,Water Bottle,Drinks,1.0,57,57.0
+2026-05-28,Thursday,Sunny,22.7,Ice Cream Cup,Snacks,2.0,28,56.0
+2026-05-28,Thursday,Sunny,22.7,Cookie,Snacks,1.25,35,43.75
+2026-05-29,Friday,Hot,28.5,Pizza Slice,Hot Food,3.5,111,388.5
+2026-05-29,Friday,Hot,28.5,Chicken Wrap,Hot Food,4.0,42,168.0
+2026-05-29,Friday,Hot,28.5,Tomato Soup,Hot Food,2.5,4,10.0
+2026-05-29,Friday,Hot,28.5,Garden Salad,Cold Food,3.0,29,87.0
+2026-05-29,Friday,HOT,28.5,Iced Lemon Tea,Drinks,1.75,66,115.5
+2026-05-29,Friday,Hot,28.5,Hot Chocolate,Drinks,1.5,4,6.0
+2026-05-29,Friday,HOT,28.5,Water Bottle,Drinks,1.0,65,65.0
+2026-05-29,Friday,Hot,28.5,Ice Cream Cup,Snacks,2.0,47,94.0
+2026-05-29,Friday,Hot,28.5,Cookie,Snacks,1.25,33,41.25
+2026-06-01,Monday,Hot,24.7,pizza slice,Hot Food,3.5,54,189.0
+2026-06-01,Monday,Hot,24.7,Chicken Wrap,Hot Food,4.0,36,144.0
+2026-06-01,Monday,Hot,24.7,Tomato Soup,Hot Food,2.5,8,20.0
+2026-06-01,Monday,Hot,24.7,Garden Salad,Cold Food,3.0,30,90.0
+2026-06-01,Monday,Hot,24.7,Iced Lemon Tea,Drinks,1.75,54,94.5
+2026-06-01,Monday,Hot,24.7,Hot Chocolate,Drinks,1.5,5,7.5
+2026-06-01,Monday,Hot,24.7,Water Bottle,Drinks,1.0,64,64.0
+2026-06-01,Monday,Hot,24.7,Ice Cream Cup,Snacks,2.0,37,74.0
+2026-06-01,Monday,Hot,24.7,Cookie,Snacks,1.25,35,43.75
+2026-06-02,Tuesday,Sunny,21.9,Pizza Slice,Hot Food,3.5,46,161.0
+2026-06-02,Tuesday,Sunny,21.9,Chicken Wrap,Hot Food,4.0,30,120.0
+2026-06-02,Tuesday,Sunny,21.9,Tomato Soup,Hot Food,2.5,10,25.0
+2026-06-02,Tuesday,Sunny,21.9,Garden Salad,Cold Food,3.0,27,81.0
+2026-06-02,Tuesday,Sunny,21.9,Iced Lemon Tea,Drinks,1.75,46,80.5
+2026-06-02,Tuesday,Sunny,21.9,Hot Chocolate,Drinks,1.5,5,7.5
+2026-06-02,Tuesday,Sunny,21.9,Water Bottle,Drinks,1.0,68,68.0
+2026-06-02,Tuesday,Sunny,21.9,Ice Cream Cup,Snacks,2.0,28,56.0
+2026-06-02,Tuesday,Sunny,21.9,Cookie,Snacks,1.25,39,48.75
+2026-06-03,Wednesday,Hot,24.7,Pizza Slice,Hot Food,3.5,47,164.5
+2026-06-03,Wednesday,Hot,24.7,Chicken Wrap,Hot Food,4.0,40,160.0
+2026-06-03,Wednesday,Hot,24.7,Tomato Soup,Hot Food,2.5,7,17.5
+2026-06-03,Wednesday,Hot,24.7,Garden Salad,Cold Food,3.0,32,96.0
+2026-06-03,Wednesday,Hot,24.7,Iced Lemon Tea,Drinks,1.75,54,94.5
+2026-06-03,Wednesday,Hot,24.7,Hot Chocolate,Drinks,1.5,4,6.0
+2026-06-03,Wednesday,Hot,24.7,Water Bottle,Drinks,1.0,69,69.0
+2026-06-03,Wednesday,Hot,24.7,Ice Cream Cup,Snacks,2.0,39,78.0
+2026-06-03,Wednesday,Hot,24.7,Cookie,Snacks,1.25,44,55.0
+2026-06-04,Thursday,Sunny,22.5,Pizza Slice,Hot Food,3.5,50,175.0
+2026-06-04,Thursday,Sunny,22.5,Chicken Wrap,Hot Food,4.0,37,148.0
+2026-06-04,Thursday,SUNNY,22.5,Tomato Soup,Hot Food,2.5,10,25.0
+2026-06-04,Thursday,Sunny,22.5,Garden Salad,Cold Food,3.0,29,87.0
+2026-06-04,Thursday,Sunny,22.5,Iced Lemon Tea,Drinks,1.75,42,73.5
+2026-06-04,Thursday,Sunny,22.5,Hot Chocolate,Drinks,1.5,6,9.0
+2026-06-04,Thursday,Sunny,22.5,WATER BOTTLE,Drinks,1.0,64,64.0
+2026-06-04,Thursday,Sunny,22.5,Ice Cream Cup,Snacks,2.0,32,64.0
+2026-06-04,Thursday,Sunny,22.5,Cookie,Snacks,1.25,37,46.25
+2026-06-05,Friday,Hot,32.7,Pizza Slice,Hot Food,3.5,110,385.0
+2026-06-05,Friday,Hot,32.7,Chicken Wrap,Hot Food,4.0,35,140.0
+2026-06-05,Friday,Hot,32.7,Tomato Soup,Hot Food,2.5,2,5.0
+2026-06-05,Friday,Hot ,32.7,Garden Salad,Cold Food,3.0,33,99.0
+2026-06-05,Friday,Hot,32.7,Iced Lemon Tea,Drinks,1.75,74,129.5
+2026-06-05,Friday,Hot,32.7,Hot Chocolate,Drinks,1.5,1,1.5
+2026-06-05,Friday,Hot,32.7,Water Bottle,Drinks,1.0,87,87.0
+2026-06-05,Friday,Hot,32.7,Ice Cream Cup,Snacks,2.0,54,108.0
+2026-06-05,Friday,Hot,32.7,cookie,Snacks,1.25,43,53.75
+2026-06-08,Monday,Sunny,14.1,Pizza Slice,Hot Food,3.5,49,171.5
+2026-06-08,Monday,Sunny,14.1,Chicken Wrap,Hot Food,4.0,37,148.0
+2026-06-08,Monday,Sunny,14.1,Tomato Soup,Hot Food,2.5,19,47.5
+2026-06-08,Monday,Sunny,14.1,Garden Salad,Cold Food,3.0,21,63.0
+2026-06-08,Monday,Sunny,14.1,Iced Lemon Tea,Drinks,1.75,30,52.5
+2026-06-08,Monday,Sunny,14.1,Hot Chocolate,Drinks,1.5,18,27.0
+2026-06-08,Monday,Sunny,14.1,Water Bottle,Drinks,1.0,43,43.0
+2026-06-08,Monday,Sunny,14.1,Ice Cream Cup,Snacks,2.0,14,28.0
+2026-06-08,Monday,Sunny,14.1,Cookie,Snacks,1.25,35,43.75
+2026-06-09,Tuesday,Rainy,18.5,Pizza Slice,Hot Food,3.5,65,227.5
+2026-06-09,Tuesday,Rainy,18.5,Chicken Wrap,Hot Food,4.0,38,152.0
+2026-06-09,Tuesday,Rainy,18.5,Tomato Soup,Hot Food,2.5,24,60.0
+2026-06-09,Tuesday,Rainy,18.5,Garden Salad,Cold Food,3.0,20,60.0
+2026-06-09,Tuesday,Rainy,18.5,Iced Lemon Tea,Drinks,1.75,23,40.25
+2026-06-09,Tuesday,Rainy,18.5,Hot Chocolate,Drinks,1.5,28,42.0
+2026-06-09,Tuesday,Rainy,18.5,Water Bottle,Drinks,1.0,51,51.0
+2026-06-09,Tuesday,Rainy,18.5,Ice Cream Cup,Snacks,2.0,16,32.0
+2026-06-09,Tuesday,Rainy,18.5,Cookie,Snacks,1.25,40,50.0
+2026-06-10,Wednesday,Hot,27.3,Pizza Slice,Hot Food,3.5,52,182.0
+2026-06-10,Wednesday,Hot,27.3,Chicken Wrap,Hot Food,4.0,36,144.0
+2026-06-10,Wednesday,Hot,27.3,Tomato Soup,Hot Food,2.5,5,12.5
+2026-06-10,Wednesday,Hot,27.3,Garden Salad,Cold Food,3.0,32,96.0
+2026-06-10,Wednesday,Hot,27.3,Iced Lemon Tea,Drinks,1.75,66,115.5
+2026-06-10,Wednesday,hot,27.3,Hot Chocolate,Drinks,1.5,1,1.5
+2026-06-10,Wednesday,Hot,27.3,Water Bottle,Drinks,1.0,72,72.0
+2026-06-10,Wednesday,Hot,27.3,ICE CREAM CUP,Snacks,2.0,41,82.0
+2026-06-10,Wednesday,Hot,27.3,Cookie,Snacks,1.25,35,43.75
+2026-06-11,Thursday,Rainy,21.0,Pizza Slice,Hot Food,3.5,63,220.5
+2026-06-11,Thursday,Rainy,21.0,Chicken Wrap,Hot Food,4.0,43,172.0
+2026-06-11,Thursday,Rainy,21.0,Tomato Soup,Hot Food,2.5,24,60.0
+2026-06-11,Thursday,Rainy ,21.0,Garden Salad,Cold Food,3.0,24,72.0
+2026-06-11,Thursday,RAINY,21.0,Iced Lemon Tea,Drinks,1.75,33,57.75
+2026-06-11,Thursday,Rainy,21.0,Hot Chocolate,Drinks,1.5,22,33.0
+2026-06-11,Thursday,Rainy,21.0,Water Bottle,Drinks,1.0,55,55.0
+2026-06-11,Thursday,Rainy,21.0,Ice Cream Cup,Snacks,2.0,20,40.0
+2026-06-11,Thursday,Rainy,21.0,Cookie,Snacks,1.25,38,47.5
+2026-06-12,Friday,Rainy,23.1,Pizza Slice,Hot Food,3.5,99,346.5
+2026-06-12,Friday,Rainy,23.1,Chicken Wrap,Hot Food,4.0,37,148.0
+2026-06-12,Friday,Rainy,23.1,Tomato Soup,Hot Food,2.5,24,60.0
+2026-06-12,Friday,rainy,23.1,Garden Salad,Cold Food,3.0,24,72.0
+2026-06-12,Friday,Rainy,23.1,Iced Lemon Tea,Drinks,1.75,43,75.25
+2026-06-12,Friday,Rainy,23.1,Hot Chocolate,Drinks,1.5,21,31.5
+2026-06-12,Friday,Rainy,23.1,Water Bottle,Drinks,1.0,61,61.0
+2026-06-12,Friday,Rainy,23.1,Ice Cream Cup,Snacks,2.0,28,56.0
+2026-06-12,Friday,rainy,23.1,Cookie,Snacks,1.25,45,56.25
+2026-06-15,Monday,Rainy,20.2,Pizza Slice,Hot Food,3.5,65,227.5
+2026-06-15,Monday,Rainy,20.2,Chicken Wrap,Hot Food,4.0,38,152.0
+2026-06-15,Monday,Rainy,20.2,TOMATO SOUP,Hot Food,2.5,28,70.0
+2026-06-15,Monday,Rainy,20.2,Garden Salad,Cold Food,3.0,17,51.0
+2026-06-15,Monday,Rainy,20.2,Iced Lemon Tea,Drinks,1.75,23,40.25
+2026-06-15,Monday,Rainy,20.2,Hot Chocolate,Drinks,1.5,27,40.5
+2026-06-15,Monday,RAINY,20.2,Water Bottle,Drinks,1.0,53,53.0
+2026-06-15,Monday,Rainy,20.2,Ice Cream Cup,Snacks,2.0,18,36.0
+2026-06-15,Monday,Rainy,20.2,Cookie,Snacks,1.25,38,47.5
+2026-06-15,Monday,Rainy,20.2,Iced Lemon Tea,Drinks,1.75,23,40.25
+2026-06-16,Tuesday,Sunny ,,Pizza Slice,Hot Food,3.5,48,168.0
+2026-06-16,Tuesday,Sunny,22.2,Chicken Wrap,Hot Food,4.0,34,136.0
+2026-06-16,Tuesday,Sunny,22.2,Tomato Soup ,Hot Food,2.5,12,30.0
+2026-06-16,Tuesday,Sunny,22.2,Garden Salad,Cold Food,3.0,22,66.0
+2026-06-16,Tuesday,Sunny,22.2,Iced Lemon Tea,Drinks,1.75,44,77.0
+2026-06-16,Tuesday,Sunny,22.2,Hot Chocolate,Drinks,1.5,9,13.5
+2026-06-16,Tuesday,Sunny,22.2,Water Bottle,Drinks,1.0,59,59.0
+2026-06-16,Tuesday,Sunny,22.2,Ice Cream Cup,Snacks,2.0,34,68.0
+2026-06-16,Tuesday,Sunny,22.2,Cookie,Snacks,1.25,32,40.0
+2026-06-17,Wednesday,Hot,25.7,Pizza Slice,Hot Food,3.5,56,196.0
+2026-06-17,Wednesday,Hot,25.7,Chicken Wrap,Hot Food,4.0,38,152.0
+2026-06-17,Wednesday,Hot,25.7,Tomato Soup,Hot Food,2.5,8,20.0
+2026-06-17,Wednesday,Hot,25.7,Garden Salad,Cold Food,3.0,34,102.0
+2026-06-17,Wednesday,Hot,25.7,Iced Lemon Tea,Drinks,1.75,59,103.25
+2026-06-17,Wednesday,Hot,25.7,Hot Chocolate,Drinks,1.5,1,1.5
+2026-06-17,Wednesday,Hot,25.7,Water Bottle,Drinks,1.0,69,69.0
+2026-06-17,Wednesday,Hot,25.7,Ice Cream Cup,Snacks,2.0,37,74.0
+2026-06-17,Wednesday,Hot,25.7,Cookie,Snacks,1.25,29,36.25
+2026-06-18,Thursday,Sunny,16.8,Pizza Slice,Hot Food,3.5,47,164.5
+2026-06-18,Thursday,Sunny,16.8,Chicken Wrap,Hot Food,4.0,37,148.0
+2026-06-18,Thursday,Sunny,16.8,Tomato Soup,Hot Food,2.5,12,30.0
+2026-06-18,Thursday,Sunny,16.8,Garden Salad,Cold Food,3.0,18,54.0
+2026-06-18,Thursday,Sunny,16.8,Iced Lemon Tea,Drinks,1.75,34,59.5
+2026-06-18,Thursday,Sunny,16.8,Hot Chocolate,Drinks,1.5,15,22.5
+2026-06-18,Thursday,Sunny ,16.8,Water Bottle,Drinks,1.0,52,52.0
+2026-06-18,Thursday,Sunny,16.8,Ice Cream Cup,Snacks,2.0,20,40.0
+2026-06-18,Thursday,Sunny,16.8,Cookie,Snacks,1.25,40,50.0
+2026-06-19,Friday,sunny,21.4,Pizza Slice,Hot Food,3.5,93,325.5
+2026-06-19,Friday,Sunny,21.4,Chicken Wrap,Hot Food,4.0,40,160.0
+2026-06-19,Friday,Sunny,21.4,Tomato Soup,Hot Food,2.5,11,27.5
+2026-06-19,Friday,Sunny,21.4,Garden Salad,Cold Food,3.0,23,69.0
+2026-06-19,Friday,Sunny,21.4,Iced Lemon Tea,Drinks,1.75,47,82.25
+2026-06-19,Friday,Sunny,21.4,Hot Chocolate,Drinks,1.5,8,12.0
+2026-06-19,Friday,Sunny,21.4,WATER BOTTLE,Drinks,1.0,55,55.0
+2026-06-19,Friday,Sunny,21.4,Ice Cream Cup,Snacks,2.0,34,68.0
+2026-06-19,Friday,Sunny,21.4,Cookie,Snacks,1.25,34,42.5
