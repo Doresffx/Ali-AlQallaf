@@ -1,6 +1,7 @@
 
 import pandas as pd
 import streamlit as st
+from pathlib import Path
 
 st.set_page_config(
     page_title="Weather Intelligence",
@@ -64,7 +65,8 @@ st.markdown("""
 # 2. LOAD THE DATA
 @st.cache_data
 def load_data():
-    return pd.read_csv("Cafeteria_sales.csv")
+    file_path = Path(__file__).parent / "Cafeteria_sales.csv"
+    return pd.read_csv(file_path)
 
 df = load_data()
 df.info()
